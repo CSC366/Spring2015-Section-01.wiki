@@ -7,4 +7,4 @@
 - Isabel Litton
 
 ## Links
-[Questions]{https://github.com/CSC366/Spring2015-Section-01/wiki/Purple-Team:-Questions)
+[Questions](https://github.com/CSC366/Spring2015-Section-01/wiki/Purple-Team:-Questions)
