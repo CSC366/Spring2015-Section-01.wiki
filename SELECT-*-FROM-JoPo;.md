@@ -1,4 +1,5 @@
 # SELECT * FROM JoPo;
+![JoPo](http://www.suomenpolkupyoratukku.fi/images/large/jopo24-turkoosi_LRG.jpg)
 ## Team Members
 
 1. Delaney Giacalone
