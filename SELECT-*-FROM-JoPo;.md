@@ -91,16 +91,6 @@
 
 
 ## Relationship Sets
-1. Device Data ← Device Registration Data
-** model ← deviceModel (many to one)
-2. Account Registration Data ← Device Registration Data
-** customerID ← customerID (one to one)
-** regSourceID ← regSourceID (one to one)
-** regSourceName ← regSourceName (one to one)
-3. Account Registration Data ← Email Event Data
-** customerID ← customerID (one to one)
-4. Account Registration Data ← Registration
-
 
 ## Entity Relationship Model
 ![](https://lh3.googleusercontent.com/-d21Q73gJ98c/VSMVMANMU-I/AAAAAAAAAgM/bSF3FZidwZY/w358-h515-no/ERDiagram.png)
