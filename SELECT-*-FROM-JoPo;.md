@@ -20,7 +20,7 @@
 ## Relationship Sets
 
 ## Entity Relationship Model
-![](https://drive.google.com/file/d/0B03jiczcUVETRWU1bHJ0XzFiVnM/view?usp=sharing)
+![](https://lh3.googleusercontent.com/-d21Q73gJ98c/VSMVMANMU-I/AAAAAAAAAgM/bSF3FZidwZY/w358-h515-no/ERDiagram.png)
 
 ## Questions
 [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Q&A)
