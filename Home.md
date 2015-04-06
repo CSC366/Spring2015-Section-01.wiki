@@ -7,3 +7,4 @@
 ## Teams
 * [SELECT * FROM JoPo;](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;)
 * [MASDA](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA)
+* [Purple Team](https://github.com/CSC366/Spring2015-Section-01/wiki/Purple-Team)
