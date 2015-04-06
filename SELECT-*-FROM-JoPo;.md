@@ -11,11 +11,20 @@
 4. Andrew Wang
 
 ## Entity Sets
-| Tables        | Are           | Cool  |
+### Customer Entity Set
+| Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| customerID | int | Unique customer Identifier |
+| *emailID | string | Unique Identifier of the customer email address |
+| zip | int | Zip code of customer |
+| state | string | State of customer |
+| gender | char | Gender of customer |
+| incomeLevel | string | Customer Income |
+| permission | string | Optin/optout indicator for marketing communications |
+| language | string | Language of customer |
+| emailDomain | string | Domain of customer email |
+| customerTier | string | Tier customer has been assigned to by BrandX |
+| regDate | string | The date of registration |
 
 ## Relationship Sets
 
