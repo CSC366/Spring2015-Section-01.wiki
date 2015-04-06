@@ -26,6 +26,36 @@
 | customerTier | string | Tier customer has been assigned to by BrandX |
 | regDate | string | The date of registration |
 
+### Registration Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| regSourceID | int | Identifier of the account registration source |
+| regSourceName | string | Name of the registration source |
+
+### Device Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| *customerID | int | Unique customer identifier |
+| *deviceModel | string | Device model |
+| *serialNumber | int | Serial number | 
+| purchaseDate | string | Purchase date |
+| ecommFlag | boolean | Indicator if purchased on ecomm site |
+| numReg | int | Number of registrations customer has |
+| regDate | string | The date of registration |
+| regID | int | Unique registration |
+
+### Store Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| storeID | int | store id |
+| storeName | string | Purchase store name |
+| storeState | string | Purchase store state |
+| storeCity | string | Purchase store city |
+
+### Customer Events Entity Set
+
+
+
 ## Relationship Sets
 
 ## Entity Relationship Model
