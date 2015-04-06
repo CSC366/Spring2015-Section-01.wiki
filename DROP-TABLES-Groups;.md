@@ -1,4 +1,4 @@
-# DROP TABLES Groups; --
+# DROP TABLES Groups;
 
 ## Team Members
 * Michael Slevin
