@@ -92,13 +92,13 @@
 
 ## Relationship Sets
 1. Device Data ← Device Registration Data
-1. * model ← deviceModel (many to one)
+** model ← deviceModel (many to one)
 2. Account Registration Data ← Device Registration Data
-2. * customerID ← customerID (one to one)
-2. * regSourceID ← regSourceID (one to one)
-2. * regSourceName ← regSourceName (one to one)
+** customerID ← customerID (one to one)
+** regSourceID ← regSourceID (one to one)
+** regSourceName ← regSourceName (one to one)
 3. Account Registration Data ← Email Event Data
-3. * customerID ← customerID (one to one)
+** customerID ← customerID (one to one)
 4. Account Registration Data ← Registration
 
 
