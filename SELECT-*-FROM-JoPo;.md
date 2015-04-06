@@ -53,7 +53,41 @@
 | storeCity | string | Purchase store city |
 
 ### Customer Events Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| customerID | int | Unique customer identifier |
+| linkName | string | Link Alias, e.g. Hero Module or Contact Customer Service |
+| url | string | Link URL |
 
+### Email Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| emailID | int | Email ID (unique) |
+| audience | string | Customer segment |
+| campaignName | string | Name of email campaign |
+| subjectLine | string | Email subject line |
+| version | int | Creative version |
+
+### Deploy Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| deployDate | string | When email has been sent |
+| deployID | int | Batch ID |
+
+### Event Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| eventTypeID | int | ID for email types |
+| eventTypeName | string | Email Type |
+| eventDate | string | When event happened |
+
+### Device Data Entity Set
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| model | string | Model of Device, relationship with Device Registration Data (#2) |
+| name | string | Name of device, such as ‘Constellation 5’ |
+| type | string | Phone, Tablet, etc. |
+| carrier | string | AT&T, Version, etc. |
 
 
 ## Relationship Sets
