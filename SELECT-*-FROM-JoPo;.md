@@ -91,21 +91,21 @@
 
 ## Relationship Sets
 
-Campaign → Deployment (one to many)
+1. Campaign → Deployment (one to many)
 
-Email → Campaign (many to one)
+2. Email → Campaign (many to one)
 
-Email → EmailEvent (one to many)
+3. Email → EmailEvent (one to many)
 
-Campaign → Customer (many to many)
+4. Campaign → Customer (many to many)
 
-Customer → Device (one to many)
+5. Customer → Device (one to many)
 
-Customer → Registration (one to many)
+6. Customer → Registration (one to many)
 
-Device → Device Model (one to one)
+7. Device → Device Model (one to one)
 
-Store → Device (one to many)
+8. Store → Device (one to many)
 
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
