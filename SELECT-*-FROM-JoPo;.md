@@ -93,7 +93,7 @@
 ## Relationship Sets
 
 ## Entity Relationship Model
-![](https://lh3.googleusercontent.com/-d21Q73gJ98c/VSMVMANMU-I/AAAAAAAAAgM/bSF3FZidwZY/w358-h515-no/ERDiagram.png)
+![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
 
 ## Questions
 [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Q&A)
