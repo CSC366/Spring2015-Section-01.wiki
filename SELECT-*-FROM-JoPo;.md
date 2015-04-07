@@ -91,17 +91,17 @@
 
 ## Relationship Sets
 
-1. Has (DeviceModels, Name) (one to one)
+1. Has (DeviceModel, Name) (one to one)
 
-2. Belongs (Devices, DeviceModels) (one to one)
+2. Belongs (Device, DeviceModel) (one to one)
 
-3. Bought From (Store, Devices) (one to many)
+3. Bought From (Store, Device) (one to many)
 
 4. Register From (Customer, Registration) (one to many)
 
-5. Registered (Customer, Devices) (one to many)
+5. Registered (Customer, Device) (one to many)
 
-6. Has (Customers, Emails) (one to one)
+6. Has (Customer, Email) (one to one)
 
 7. Subscribed (Email, Campaign) (many to one)
 
