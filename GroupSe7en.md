@@ -7,7 +7,7 @@
 * Max Linsenbard
 
 ## ER Diagram
-![](http://imgur.com/qapWaYN)
+![](http://i.imgur.com/qapWaYN.png)
 
 ## Linked Pages
 
