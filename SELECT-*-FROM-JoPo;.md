@@ -89,8 +89,17 @@
 | type | string | Phone, Tablet, etc. |
 | carrier | string | AT&T, Version, etc. |
 
-
 ## Relationship Sets
+
+Campaign → Deployment (one to many)
+Email → Campaign (many to one)
+Email → EmailEvent (one to many)
+Campaign → Customer (many to many)
+Customer → Device (one to many)
+Customer → Registration (one to many)
+Device → Device Model (one to one)
+Store → Device (one to many)
+
 
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
