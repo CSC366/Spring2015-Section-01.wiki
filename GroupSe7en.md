@@ -8,3 +8,4 @@
 
 ## Linked Pages
 
+[GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
