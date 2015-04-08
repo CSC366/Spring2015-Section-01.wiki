@@ -4,7 +4,10 @@ Q2: What are we designing for? A general database for all information? Or for sp
 Q3: Can a device be registered multiple times? By different/same person(s) as well? (Possible multiple device registration IDs per person)  
 Q4: Can a device be purchased multiple times? (One device ID with multiple purchase id, dates, etc.)  
 Q5: Can numerous accounts be held by one customer?  
-Q6:   
+Q6: One campaign for one email?  
+Q7: Can one account have more than one email?  
+Q8: Device registered by a customer or account?  
+Q9:  
 Alex  
 Q1: How are we supposed to include foreign keys in our design?  
   
