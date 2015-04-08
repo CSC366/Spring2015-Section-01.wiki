@@ -6,7 +6,7 @@ It is slightly redundant, as typically the EmailID will be the same as a custome
 
 * What is the Customer Tier field used for?
 
-The Customer Tier field is used as another level of distinguishing customers.  It is based on the number of products registered with BrandX.
+The Customer Tier field is a way to classify groups of customers, and the tier they are in is based upon the number of registered devices.
 
 
 * If the customer purchasing and registering are not the same, how is this handled?
