@@ -12,7 +12,7 @@ A6: There can multiple emails sent in one campaign.
 Q7: Can one account have more than one email?  
 A7: Yes. An account/customer can have multiple emails associated with it.  
 Q8: Device registered by a customer or account?  
-A9: A customer is an account. Device registered by email.    
+A8: A customer is an account. Device registered by email.    
 Alex  
 Q1: How are we supposed to include foreign keys in our design?  
 Don't    
