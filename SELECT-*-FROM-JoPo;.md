@@ -14,8 +14,8 @@
 ### Customer Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| customerID | int | Unique customer Identifier |
-| *emailID | string | Unique Identifier of the customer email address |
+| **customerID** | int | Unique customer Identifier |
+| emailID | string | Unique Identifier of the customer email address |
 | zip | int | Zip code of customer |
 | state | string | State of customer |
 | gender | char | Gender of customer |
@@ -29,15 +29,15 @@
 ### Registration Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| regSourceID | int | Identifier of the account registration source |
+| **regSourceID** | int | Identifier of the account registration source |
 | regSourceName | string | Name of the registration source |
 
 ### Device Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| *customerID | int | Unique customer identifier |
-| *deviceModel | string | Device model |
-| *serialNumber | int | Serial number | 
+| **customerID** | int | Unique customer identifier |
+| **deviceModel** | string | Device model |
+| **serialNumber** | int | Serial number | 
 | purchaseDate | string | Purchase date |
 | ecommFlag | boolean | Indicator if purchased on ecomm site |
 | numReg | int | Number of registrations customer has |
@@ -47,7 +47,7 @@
 ### Store Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| storeID | int | store id |
+| **storeID** | int | store id |
 | storeName | string | Purchase store name |
 | storeState | string | Purchase store state |
 | storeCity | string | Purchase store city |
@@ -55,14 +55,14 @@
 ### Customer Events Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| customerID | int | Unique customer identifier |
+| **customerID** | int | Unique customer identifier |
 | linkName | string | Link Alias, e.g. Hero Module or Contact Customer Service |
 | url | string | Link URL |
 
 ### Email Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| emailID | int | Email ID (unique) |
+| **emailID** | int | Email ID (unique) |
 | audience | string | Customer segment |
 | campaignName | string | Name of email campaign |
 | subjectLine | string | Email subject line |
@@ -72,19 +72,19 @@
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | deployDate | string | When email has been sent |
-| deployID | int | Batch ID |
+| **deployID** | int | Batch ID |
 
 ### Event Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| eventTypeID | int | ID for email types |
+| **eventTypeID** | int | ID for email types |
 | eventTypeName | string | Email Type |
 | eventDate | string | When event happened |
 
 ### Device Data Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| model | string | Model of Device, relationship with Device Registration Data (#2) |
+| **model** | string | Model of Device, relationship with Device Registration Data (#2) |
 | name | string | Name of device, such as ‘Constellation 5’ |
 | type | string | Phone, Tablet, etc. |
 | carrier | string | AT&T, Version, etc. |
