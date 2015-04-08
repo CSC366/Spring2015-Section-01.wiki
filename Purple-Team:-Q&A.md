@@ -4,4 +4,5 @@
 4. What is the "version" field in email event data?  
 5. Is the "version" field related to the "audience" field?  
 6. Is the "deployment date" field in email event data a time stamp or just the date?
+7. Can a device be registered more than once?
 
