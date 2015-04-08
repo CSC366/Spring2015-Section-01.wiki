@@ -1,9 +1,9 @@
 # Database Model  
   
 ## Device Models (Entity)  
-Device Model 
-Device Name
-Device Type 
+Device Model  
+Device Name  
+Device Type  
 Carrier  
   
 ## Devices (Entity)  
