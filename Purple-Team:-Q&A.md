@@ -5,4 +5,6 @@
 5. Is the "version" field related to the "audience" field?  
 6. Is the "deployment date" field in email event data a time stamp or just the date?
 7. Can a device be registered more than once?
+8. Can we get better than date granularity from the "Event Date" field of the Email Event Data?
+9. Are device model numbers unique?
 
