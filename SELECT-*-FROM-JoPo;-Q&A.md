@@ -7,4 +7,5 @@ Yes
 4. Dataset 3: Do we have a device names entity set to have a relationship with?
 5. Dataset 4: What are the the "version" and "Audience" attributes used for?
 version and Audience is used for emails.
+6. How will we know what data types to choose?  Can we assume them? Yes, but fix them later.
 
