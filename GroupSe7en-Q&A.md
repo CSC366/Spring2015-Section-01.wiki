@@ -8,3 +8,4 @@
 * Are redundant/non-applicable fields intended to be kept?
 * What is the Version field?
 * Can we get a list of the datatypes for each field?
+* How specific is the Event Date? Day/Hours/Minutes/ms?
