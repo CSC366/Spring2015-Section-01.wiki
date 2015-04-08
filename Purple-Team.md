@@ -1,7 +1,7 @@
 # Purple Team
 ## Team Members
 - Luke Gordon
-- Tyler Hutchinson
+- Taylor Hutchinson
 - Cameron Hom
 - Darren Huang
 - Isabel Litton
