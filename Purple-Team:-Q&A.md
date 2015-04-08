@@ -1,4 +1,4 @@
-1. Customer ID, serial number, registration ID - int or string, length?  
+1. Customer ID, registration ID - int or string, length?  
 2. What is the "customer tier" field in account registration data?
 3. Is the "customer tier" field related to the "audience" field?
 4. What is the "version" field in email event data?
