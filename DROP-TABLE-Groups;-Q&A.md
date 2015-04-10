@@ -78,6 +78,26 @@
 * They look at the number of devices that customers have registered
 * Can be 0
 
+**Purchase date doesn’t include time, registration date might include time (will be consistent)**
+
+**Number of registrations from customer should be kept, just because we’re not sure what it really is**
+* Some registrations might not be included in dataset
+* This field doesn’t matter all that much for this exercise
+
+**Possible for one device to have multiple purchase dates, but the same customer cannot purchase the same device twice**
+
+**Customers can only have one account**
+* If I made two accounts, I would be two separate “customers”
+
+**Campaign IDs can be different campaign with the same name**
+
+**Batches are the same email, different people**
+
+**Device Reg: Can multiple devices be registered in the same registration?**
+* No, they will all have separate registration ID
+
+
+
 
 
 
