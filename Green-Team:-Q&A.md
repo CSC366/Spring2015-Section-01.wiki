@@ -2,8 +2,7 @@
 1. **Is the Campaign Name of an Email Campaign unique?**  
 Yes, Campaign Name is the highest level of a Campaign hierarchy
 1. **What is an Email Event Version?**
-1. **How is the field Income Level represented?  
-1. **Is it by brackets or a raw number?**  
+1. **How is the field Income Level represented? Is it by brackets or a raw number?**  
 Range (string), but we can format it however we want after we parse it
 1. **Is a Device Model unique?**  
 Yes (within the Device Data set)
