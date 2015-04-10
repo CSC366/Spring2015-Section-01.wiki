@@ -21,6 +21,7 @@ Purchase Store Name
 Purchase Store State  
   
 ## Customer (Entity)  
+CustomerID  
 Gender  
 Income Level  
 Language  
