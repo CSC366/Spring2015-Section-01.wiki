@@ -1,7 +1,7 @@
 # Green Team: Q&A
 * Is the Campaign Name of an Email Campaign unique?
 * What is an Email Event Version?
-* How is the field Income Level represented? Is it by brackets or a raw number?
+* **How is the field Income Level represented? Is it by brackets or a raw number?** Range (string), but we can format it however we want after we parse it
 * **Is a Device Model unique?** Yes (within the Device Data set)
 * **Is the Device Model a string or a number?** String
 * **Are there multiple Links in each email?** Yes
