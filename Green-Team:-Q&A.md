@@ -10,7 +10,8 @@ Yes (within the Device Data set)
 String
 1. **Are there multiple Links in each email?**  
 Yes
-1. **How is the Number of Registrations determined? Is it the total or current number of devices?**
+1. **How is the Number of Registrations determined? Is it the total or current number of devices?**  
+Number of Registrations is the total number of devices registered by a customer. It is possible for this number to be 0 if a customer registers an account with a device. The number should be the same across all records for a customer in the Device Registration Data set. The logic behind the count is not important.
 1. **Do the Purchase Date and Registration Date also include the time?**  
 Purchase Date and Registration Date DO NOT include time (self-reported by customers or unimportant to know)  
 Event Date and Deployment Date DO include time since time of day is useful information
