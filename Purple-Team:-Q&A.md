@@ -14,17 +14,22 @@
    
    -no
 6. Can a device be registered more than once?registered by a new customer.
+   
    -yes. Either a device can be registered both online AND in store, or it can be registered, sold, 
     and registered by a new customer.
    -A device may also have multiple purchase dates, but not by the same customer
 7. Can we get better than date granularity from the "Event Date" field of the Email Event Data?
+   
    -yes, precise time of day
 8. Are device model numbers unique?
+   
    -yes
 9. What type of locations? Stores, registrations sources?
 10. Do we need a table for information about specific phones, or will this be contained in the registration data?
 11. In report 2, account registration report, do you want the count of customer IDs for each combination of state, month, and permission?
 12. How many distinct links do you use? Less than 1,000? A million?
+   
    -a lot
 13. Do all emails in a batch version have identical subject, link, etc?
+   
    -yes
