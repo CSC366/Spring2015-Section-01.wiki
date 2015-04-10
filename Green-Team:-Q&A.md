@@ -7,4 +7,5 @@
 * **Are there multiple Links in each email?** Yes
 * How is the Number of Registrations determined? Is it the total or current number of devices?
 * Do the Purchase Date and Registration Date also include the time?
-* How is the Audience represented?
+* **How is the Audience represented?**  
+Description (string), e.g. "People who have tablets"
