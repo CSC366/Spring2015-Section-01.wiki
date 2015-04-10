@@ -29,3 +29,56 @@
 * More products = higher tier
 * Based on number of products registered
 
+**Brand X does not sell products directly**
+* Carriers, etc do not give sales data back
+* All purchase info is found through registration data
+* Purchase date is self-reported
+
+**Device is attached to the person who registered it**
+
+**Devices can be registered multiple times by multiple customers?**
+* Yes, theoretically
+* Deduplication should take care of this issue though
+* Will keep only most recent record of device type
+* No serial numbers on two registrations (two devices) will end up with just one device registration
+* Device CAN be registered again by a different customer
+* Deduplication looks at customer and model
+* If customer is different, it won’t drop one of the registrations
+
+**Campaign name identifies email event?**
+* Name is one of the keys that identifies unique event
+* Customer ID, Campaign Name, Deployment ID, Event Type ID defines a unique event 
+
+**Same customer can get different versions of same campaign email**
+
+**Different audiences can get same email campaign, version, subject**
+
+**Audiences:**
+* Recent owners
+* People with phones
+* etc
+
+**Version, audience, subject line will not always be populated**
+* Only if there is a difference somewhere
+* All the same, then audience and subject line will be null
+
+**Some fields will be nullable, some will not**
+* Some fields can never be null (Campaign name, Customer name)
+
+**Device model**
+* Unique across all models, but not in data overall
+
+**Income data**
+* Will be a range, probably a string
+
+**Email can and will have multiple links**
+
+**Customer number of registrations**
+* Received from Brand X
+* They look at the number of devices that customers have registered
+* Can be 0
+
+
+
+
+
