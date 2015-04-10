@@ -21,6 +21,7 @@
 
 **Are email ID and customer ID different? Purpose of email ID?**
 * Possible for one customer ID to have multiple email IDs
+
 **Customer tier attribute**
 * Identifies different groups of customers
 * Platinum, Gold, Silver
