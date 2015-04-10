@@ -3,7 +3,6 @@
 * Matt Versaggi
 * Nick Donaldson
 * Brandon Livitski
-* Daniel Pierson
 * Max Linsenbard
 
 ## ER Diagram
