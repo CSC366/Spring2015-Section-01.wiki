@@ -1,13 +1,17 @@
 1. Customer ID, registration ID - int or string, length?  
 2. What is the "customer tier" field in account registration data?
+   
    -determined by number of products you have REGISTERED from BrandX. Tiers are bronze, silver, gold, etc
 3. Is the "customer tier" field related to the "audience" field?
+   
    -no
 4. What is the "version" field in email event data?
+   
    -For campaigns with multiple touches, subsequent emails will have a new version as well as deployment date
    -version is a string
    -multiple creative versions may be sent in the same campaign at the same time
 5. Is the "version" field related to the "audience" field?
+   
    -no
 6. Can a device be registered more than once?registered by a new customer.
    -yes. Either a device can be registered both online AND in store, or it can be registered, sold, 
