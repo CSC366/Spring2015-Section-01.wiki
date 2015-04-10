@@ -1,7 +1,8 @@
 # Green Team: Q&A
 1. **Is the Campaign Name of an Email Campaign unique?**  
 Yes, Campaign Name is the highest level of a Campaign hierarchy
-1. **What is an Email Event Version?**
+1. **What is an Email Event Version?**  
+Description (string) of different emails that are part of the same Email Campaign. For example, it can differentiate emails sent on different days in a period of time or A/B testing.
 1. **How is the field Income Level represented? Is it by brackets or a raw number?**  
 Range (string), but we can format it however we want after we parse it
 1. **Is a Device Model unique?**  
