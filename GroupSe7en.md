@@ -7,7 +7,7 @@
 
 # Lab 2
 ## Simplified Database Design
-![](http://i.imgur.com/qapWaYN.png)
+![Simple Database Design Image](http://i.imgur.com/qapWaYN.png)
 
 ## Database Design Document
 [ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/552b0de4-2044-4e28-81af-69180a00ce7d)
