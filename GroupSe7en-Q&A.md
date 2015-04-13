@@ -26,7 +26,13 @@ Under the first report, Click to Open Rate should be
 
 
 * How is the number of registered devices gotten and is there enforcement that they must all be in the database?
+
+Provided by BrandX, unsure meaning currently.
+
 * Are redundant/non-applicable fields intended to be kept?
-* What is the Version field?
-* Can we get a list of the datatypes for each field?
+
+Keep all fields that are non-reproducable with the remaining information.
+
 * How specific is the Event Date? Day/Hours/Minutes/ms?
+
+Event Date will be provided as a DATETIME
