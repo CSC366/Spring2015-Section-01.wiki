@@ -18,8 +18,6 @@
   Name  
   Type  
   Carrier  
-* __Devices:(Weak)__  
-  Model(Pseudo-Id)  
   Serial Number  
 * __Customer:__  
   CustomerID(Primary Key)  
@@ -54,6 +52,13 @@
   Link Name(Pseudo-Id)  
 * __URL's:__  
   URL(Primary Key)  
+* __Device Registrations__  
+  Registration ID(Primary Key)  
+  Purchase Date  
+  Purchase Store Name  
+  Purchase Store State  
+  Purchase Store City  
+  Ecomm Flag  
 
 ## Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
