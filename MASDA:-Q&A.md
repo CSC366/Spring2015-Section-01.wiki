@@ -1,6 +1,8 @@
 #Questions:  
 Q1: Do we need all the attributes/data for our database design? (Are we allowed to not include attributes?)  
+A1: If we are 100% sure we can retrieve that data from our remaining data.  
 Q2: What are we designing for? A general database for all information? Or for specifically the 3 reports we are given?  
+A2:  
 Q3: Can a device be registered multiple times? By different/same person(s) as well? (Possible multiple device registration IDs per person)  
 A3: Yes. But by different people.  
 Q4: Can a device be purchased multiple times? (One device ID with multiple purchase id, dates, etc.)  
