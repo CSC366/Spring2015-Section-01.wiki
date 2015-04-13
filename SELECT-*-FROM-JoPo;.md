@@ -35,14 +35,14 @@
 ### Device Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **customerID** | int | Unique customer identifier |
-| **deviceModel** | string | Device model |
-| **serialNumber** | int | Serial number | 
+| customerID | int | Unique customer identifier |
+| deviceModel | string | Device model |
+| serialNumber | int | Serial number | 
 | purchaseDate | string | Purchase date |
 | ecommFlag | boolean | Indicator if purchased on ecomm site |
 | numReg | int | Number of registrations customer has |
 | regDate | string | The date of registration |
-| regID | int | Unique registration |
+| **regID** | int | Unique registration |
 
 ### Store Entity Set
 | Name        | Type           | Description  |
@@ -62,11 +62,10 @@
 ### Email Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **emailID** | int | Email ID (unique) |
-| audience | string | Customer segment |
-| campaignName | string | Name of email campaign |
+| **audience** | string | Customer segment |
+| **campaignName** | string | Name of email campaign |
 | subjectLine | string | Email subject line |
-| version | int | Creative version |
+| **version** | int | Creative version |
 
 ### Deploy Entity Set
 | Name        | Type           | Description  |
@@ -79,15 +78,15 @@
 | ------------- |:-------------:| -----:|
 | **eventTypeID** | int | ID for email types |
 | eventTypeName | string | Email Type |
-| eventDate | string | When event happened |
+| **eventDate** | string | When event happened |
 
 ### Device Data Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | **model** | string | Model of Device, relationship with Device Registration Data (#2) |
-| name | string | Name of device, such as ‘Constellation 5’ |
+| **name** | string | Name of device, such as ‘Constellation 5’ |
 | type | string | Phone, Tablet, etc. |
-| carrier | string | AT&T, Version, etc. |
+| **carrier** | string | AT&T, Version, etc. |
 
 ## Relationship Sets
 
