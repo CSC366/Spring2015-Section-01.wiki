@@ -93,11 +93,12 @@
 1. Belongs (Device, DeviceModel) 
    * many to one
    * Device Participates in Device Model
-
-
-2. Belongs (Device, DeviceModel) (one to one)
-
-3. Bought From (Store, Device) (one to many)
+2. Sells (Store, Device) 
+  * one to many
+  * Device participates in Store
+3. Completes (Customer, Registration) 
+  * one to one
+  * Customer participates in Registration
 
 4. Register From (Customer, Registration) (one to many)
 
