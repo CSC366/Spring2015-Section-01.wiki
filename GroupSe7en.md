@@ -60,6 +60,20 @@
   Purchase Store City  
   Ecomm Flag  
 
+## List of Relationship Sets
+* __Has(Registrations, DeviceModels)():__
+* __Performs(Customer, Registrations)():__ 
+* __RegistersWith(Customers, RegistrationSources)():__     
+* __Have(Customers, EmailIDs)():__  
+* __PartOf(EmailIDs, Campaigns)():__  
+* __Receives(EmailIDs, EmailMessages)():__  
+* __Distribute(Campaigns, EmailMessages)():__  
+* __Contains(EmailMessages, Links)():__  
+* __Prompt(EmailMessages, Events)():__  
+* __Contains(Events, links)():__  
+* __PointTo(Links, URLs)():__  
+
+
 ## Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
 * [QA Notes] (http://pastebin.com/wYjq4pJX)
