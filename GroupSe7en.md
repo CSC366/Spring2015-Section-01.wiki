@@ -1,4 +1,4 @@
-# GroupSe7en
+## GroupSe7en
 ## Members
 * Matt Versaggi
 * Nick Donaldson
@@ -10,17 +10,47 @@
 
 ## List of Entity Sets
 
-* Device Details:
-* * Model
-* Devices:
-* Customer:
-* Registration Sources:
-* Email ID's:
-* Campaigns:
-* Sent Emails:
-* Events:
-* Links:
-* URL's:
+* __Device Details:__  
+  Model(Primary Key)  
+  Name  
+  Type  
+  Carrier  
+* __Devices:(Weak)__  
+  Model(Pseudo-Id)  
+  Serial Number  
+* __Customer:__  
+  CustomerID(Primary Key)  
+  EmailID  
+  ZIP  
+  State  
+  Gender  
+  Income Level  
+  Permission  
+  Language  
+  Registration Date  
+  Email Domain  
+  Customer Tier  
+  Number of Registrations  
+* __Registration Sources:__  
+  Registration Source ID(Primary Key)  
+  Registration Source Name  
+* __Email ID's:__  
+  EmailID(Primary Key)  
+* __Campaigns:__  
+  Campaign Name(Primary Key)  
+  Audience  
+* __Sent Emails:__  
+  Deployment ID(Primary Key)  
+  Deployment Date  
+  Subject Line  
+  Version  
+* __Events:__  
+  Event Type ID(Primary Key)  
+  Event Type Name  
+* __Links:(Weak)__  
+  Link Name(Pseudo-Id)  
+* __URL's:__  
+  URL(Primary Key)  
 
 
 ## Linked Pages
