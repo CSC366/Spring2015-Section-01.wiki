@@ -90,7 +90,10 @@
 
 ## Relationship Sets
 
-1. Has (DeviceModel, Name) (one to one)
+1.Belongs (Device, DeviceModel) 
+1. * many to one
+1. * Device Participates in Device Model
+
 
 2. Belongs (Device, DeviceModel) (one to one)
 
