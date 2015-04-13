@@ -2,12 +2,31 @@
 
 # Data Information
 ## Account Registration Data
+* **Are email ID and customer ID different? Purpose of email ID?**
+> Possible for one customer ID to have multiple email IDs
+
+* **What is the Customer tier attribute**
+> * Identifies different groups of customers
+> * Platinum, Gold, Silver
+> * Number of products of Brand X owned by customer
+> * More products = higher tier
+> * Based on number of products registered
+
 ## Device Registration Data
 * **Do device registrations have a source? Or is that only for accounts?**
 > Devices can be registered in store or online. Same thing goes for customer accounts.
 
 * **Can there be multiple registrations per device? Can multiple people be registered to the same device at the same time?**
-> Yes. but there will be a different registrationID.
+>    * Yes, theoretically but will have difference RegistrationId
+>    * Deduplication should take care of this issue though
+>    * Will keep only most recent record of device type
+>    * No serial numbers on two registrations (two devices) will end up with just one device registration
+>    * Device CAN be registered again by a different customer
+>    * Deduplication looks at customer and model
+>    * If customer is different, it won’t drop one of the registrations
+
+* How is device registered to a customer?
+> Device is attached to the person who registered it
 
 ## Email Event Data
 * **Do we need campaignName as part of the primary key?**
@@ -15,6 +34,14 @@
 
 * **What are the the "version" and "Audience" attributes used for?**
 > version and Audience is used for emails.
+> * Audiences:
+>    * Recent owners
+>    * People with phones
+>    * etc
+
+* **Campaign name identifies email event?**
+>    * Name is one of the keys that identifies unique event
+>    * Customer ID, Campaign Name, Deployment ID, Event Type ID defines a unique event
 
 ## Device Data
 
