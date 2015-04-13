@@ -34,6 +34,7 @@
 * How is device registered to a customer?
 > Device is attached to the person who registered it
 
+* **Possible for one device to have multiple purchase dates, but the same customer cannot purchase the same device twice**
 ## Email Event Data
 * **Do we need campaignName as part of the primary key?**
 > Yes
