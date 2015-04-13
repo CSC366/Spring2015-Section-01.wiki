@@ -5,15 +5,14 @@
 * Brandon Livitski
 * Max Linsenbard
 
+# Lab 2
 ## Simplified Database Design
 ![](http://i.imgur.com/qapWaYN.png)
 
-# Lab 2
 ## Database Design Document
 [ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/552b0de4-2044-4e28-81af-69180a00ce7d)
 
 ## List of Entity Sets
-
 * __Device Details:__  
   Model(Primary Key)  
   Name  
@@ -56,8 +55,6 @@
 * __URL's:__  
   URL(Primary Key)  
 
-
 ## Linked Pages
-
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
 * [QA Notes] (http://pastebin.com/wYjq4pJX)
