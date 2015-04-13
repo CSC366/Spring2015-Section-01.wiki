@@ -7,6 +7,6 @@
   * Yes
 4. **Dataset 4: What are the the "version" and "Audience" attributes used for?**
   * version and Audience is used for emails.
-5. **How will we know what data types to choose?  Can we assume them? **
+5. **How will we know what data types to choose?  Can we assume them?**
   * Assume datatypes, but change it when you get the data files.
 
