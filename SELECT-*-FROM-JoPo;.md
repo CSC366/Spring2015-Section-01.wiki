@@ -67,7 +67,7 @@
 | subjectLine | string | Email subject line |
 | **version** | int | Creative version |
 
-### Deploy Entity Set
+### Deployment Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | deployDate | string | When email has been sent |
