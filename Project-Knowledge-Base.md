@@ -5,7 +5,7 @@
 * **Are email ID and customer ID different? Purpose of email ID?**
 > Possible for one customer ID to have multiple email IDs
 
-* Income data
+* **What is Income data**
 >    * Will be a range, probably a string
 
 * **What is the Customer tier attribute**
@@ -46,17 +46,16 @@
 >    * Name is one of the keys that identifies unique event
 >    * Customer ID, Campaign Name, Deployment ID, Event Type ID defines a unique event
 
-* Email can and will have multiple links
+* **Email can and will have multiple links**
 
 ## Device Data
-* Device model
+* **Device model**
 > Unique across all models, but not in data overall
-
 
 # Other
 * **How will we know what data types to choose?  Can we assume them?**
 > Assume datatypes, but change it when you get the data files.
 
-* Some fields will be nullable, some will not
+* **Some fields will be nullable, some will not**
     * Some fields can never be null (Campaign name, Customer name)
 
