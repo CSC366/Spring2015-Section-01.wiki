@@ -62,15 +62,25 @@
 
 ## List of Relationship Sets
 * __Has(Registrations, DeviceModels)(Many-to-One):__
+
 * __Performs(Customer, Registrations)(Many-to-Many):__ 
+
 * __RegistersWith(Customers, RegistrationSources)(Many-to-One):__     
+
 * __Have(Customers, EmailIDs)(Many-to-One):__  
+
 * __PartOf(EmailIDs, Campaigns)(Many-to-Many):__  
+
 * __Receives(EmailIDs, EmailMessages)(Many-to-Many):__  
+
 * __Distribute(Campaigns, EmailMessages)(Many-to-Many):__  
+
 * __Contains(EmailMessages, Links)(One-to-Many):__  
+
 * __Prompt(EmailMessages, Events)(One-to-Many):__  
+
 * __Contains(Events, links)(Many-to-One):__  
+
 * __PointTo(Links, URLs)(Many-to-One)(Weak set identifier):__  
 
 
