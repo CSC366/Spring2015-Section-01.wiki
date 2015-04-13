@@ -5,8 +5,11 @@
 * Brandon Livitski
 * Max Linsenbard
 
-## ER Diagram
+## Simplified Database Design
 ![](http://i.imgur.com/qapWaYN.png)
+
+## Database Design Document
+[ER Model](https://www.lucidchart.com/publicSegments/view/552b0de4-2044-4e28-81af-69180a00ce7d)
 
 ## List of Entity Sets
 
