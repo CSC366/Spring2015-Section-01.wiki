@@ -36,8 +36,10 @@
 
 * **Possible for one device to have multiple purchase dates, but the same customer cannot purchase the same device twice**
 ## Email Event Data
-* **Do we need campaignName as part of the primary key?**
-> Yes
+* **Is the Campaign Name of an Email Campaign unique?**  
+>Yes, Campaign Name is the highest level of a Campaign hierarchy
+
+
 
 * **What are the the "version" and "Audience" attributes used for?**
 > version and Audience is used for emails.
@@ -45,6 +47,8 @@
 >    * Recent owners
 >    * People with phones
 >    * etc
+> * What is an Email Event Version? 
+> Description (string) of different emails that are part of the same Email Campaign. For example, it can differentiate emails sent on different days in a period of time or A/B testing.
 
 * **Campaign name identifies email event?**
 >    * Name is one of the keys that identifies unique event
