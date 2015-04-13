@@ -2,7 +2,9 @@
 
 ## Our customer: [Rosetta San Luis Obispo](http://www.rosetta.com/)
 
-**Instructions:** _create team pages. create lists of Q&A questions, link to team pages._
+**Instructions:** _create team pages. create lists of Q&A questions, link to team pages.
+
+## [Project Knowledge Base](https://github.com/CSC366/Spring2015-Section-01/wiki/Project-Knowledge-Base)
 
 ## Teams
 * [SELECT * FROM JoPo;](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;)
