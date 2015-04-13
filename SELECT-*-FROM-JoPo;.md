@@ -99,18 +99,19 @@
 3. Completes (Customer, Registration) 
   * one to one
   * Customer participates in Registration
-
-4. Register From (Customer, Registration) (one to many)
-
-5. Registered (Customer, Device) (one to many)
-
-6. Has (Customer, Email) (one to one)
-
-7. Subscribed (Email, Campaign) (many to one)
-
-8. Gets (Email, EmailEvent) (one to many)
-
-9. Is (Campaign, Deployment) (one to many)
+4. Registers (Customer, Device) 
+  * many to many
+  * Device participates in Customer
+5. Receives (Customer, EmailMessage) 
+  * many to many
+6. Subscribes (EmailMessage, Campaign) 
+  * many to many
+  * EmailMessage participates in Campaign
+7. Has (EmailMessage, EmailEvent) 
+  * one to many
+8. Is (Campaign, Deployment) 
+  * one to many
+  * Deployment participates in Campaign
 
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
