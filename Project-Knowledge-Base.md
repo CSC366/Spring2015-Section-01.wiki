@@ -1,5 +1,4 @@
 ### Place your Team's Q/A here. Please try to not add any redundant information.
-# SELECT * FROM JoPo;
 1. **Do device registrations have a source? Or is that only for accounts?**
   * Devices can be registered in store or online. Same thing goes for customer accounts.
 2. **Can there be multiple registrations per device? Can multiple people be registered to the same device at the same time?**
