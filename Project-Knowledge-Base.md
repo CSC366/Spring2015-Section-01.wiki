@@ -70,6 +70,7 @@
 
 ## Device Data
 * **Device model**
+
 > Unique across all models, but not in data overall
 
 # Other
