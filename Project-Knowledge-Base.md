@@ -71,7 +71,7 @@
 ## Device Data
 * **Device model**
 
-> Unique across all models, but not in data overall
+  > Unique across all models, but not in data overall
 
 # Other
 * **How will we know what data types to choose?  Can we assume them?**
