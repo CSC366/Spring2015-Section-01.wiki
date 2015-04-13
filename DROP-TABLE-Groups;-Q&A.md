@@ -19,8 +19,8 @@
 
 ## Other Questions and Notes
 
-**Are email ID and customer ID different? Purpose of email ID?**
-* Possible for one customer ID to have multiple email IDs
+* Are email ID and customer ID different? Purpose of email ID?**
+    * Possible for one customer ID to have multiple email IDs
 
 **Customer tier attribute**
 * Identifies different groups of customers
