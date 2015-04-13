@@ -2,6 +2,9 @@
 
 # Data Information
 ## Account Registration Data
+* **Customers can only have one account**
+>  If I made two accounts, I would be two separate “customers”
+
 * **Are email ID and customer ID different? Purpose of email ID?**
 > Possible for one customer ID to have multiple email IDs
 
@@ -57,5 +60,5 @@
 > Assume datatypes, but change it when you get the data files.
 
 * **Some fields will be nullable, some will not**
-    * Some fields can never be null (Campaign name, Customer name)
+>  Some fields can never be null (Campaign name, Customer name)
 
