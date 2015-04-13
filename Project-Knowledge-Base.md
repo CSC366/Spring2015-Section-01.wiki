@@ -56,6 +56,18 @@
 
 * **Email can and will have multiple links**
 
+* **Click to Open Rate and Click Rate have identical descriptions, can you distinguish between them?**
+> Under the first report, Click to Open Rate should be "Unique Emails Clicked/Unique Emails OPENED"
+
+* **How specific is the Event Date? Day/Hours/Minutes/ms?**
+> Event Date will be provided as a DATETIME
+
+* **How many distinct links do you use? Less than 1,000? A million?**
+> a lot
+
+* **Do all emails in a batch version have identical subject, link, etc?**
+> yes
+
 ## Device Data
 * **Device model**
 > Unique across all models, but not in data overall
