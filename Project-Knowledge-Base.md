@@ -41,11 +41,19 @@
 > Device is attached to the person who registered it
 
 * **Possible for one device to have multiple purchase dates, but the same customer cannot purchase the same device twice**
+
+* **Brand X does not sell products directly**
+> *Carriers, etc do not give sales data back
+> *All purchase info is found through registration data
+> *Purchase date is self-reported
+
+* **Are serial numbers always unique?**
+> Serial number is self-reported, so it may not be accurate and may be null.
+
+
 ## Email Event Data
 * **Is the Campaign Name of an Email Campaign unique?**  
 >Yes, Campaign Name is the highest level of a Campaign hierarchy
-
-
 
 * **What are the the "version" and "Audience" attributes used for?**
 > version and Audience is used for emails.
@@ -72,7 +80,8 @@
 > a lot
 
 * **Do all emails in a batch version have identical subject, link, etc?**
-> yes
+> * Yes
+> * Batches are the same email to a different set of people
 
 ## Device Data
 * **Device model**
