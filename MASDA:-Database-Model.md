@@ -1,5 +1,5 @@
 # Database Model  
-![](http://puu.sh/h5H2x/7726365e60.jpg)
+![](http://puu.sh/hd9WC/1eee2f233c.png)
 ## Device Models (Entity)  
 Device Model  
 Device Name  
