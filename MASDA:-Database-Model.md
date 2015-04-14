@@ -1,17 +1,7 @@
 # Database Model  
 ![](http://puu.sh/hd9YW/3179401328.png)
 ## Device Models (Entity)
-Customer
-Customer Account
-Registration
-Stores
-Devices
-Model
-Email Address
-Emails
-Campaign
-Event
-Link
+Customer, Customer Account, Registration, Stores, Devices, Model, Email Address, Emails, Campaign, Event, Link
   
 ## Entity Sets (primary keys in italics)
 Customer Account(_Customer Id_, Permission, Reg Date, Customer Tier, Number Registrations)
