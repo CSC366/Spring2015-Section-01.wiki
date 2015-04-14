@@ -1,5 +1,5 @@
 # Initial E-R Model
-![](http://i.imgur.com/JIVkFHN.jpg)
+![](http://i.imgur.com/wHiHIkt.jpg)
 
 ### Email Campaigns
 String Campaign Name  
