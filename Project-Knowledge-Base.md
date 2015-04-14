@@ -18,7 +18,7 @@
 > * More products = higher tier
 > * Based on number of products registered
 
-* ** How are Email ID and Customer ID different? Why have both?**
+* **How are Email ID and Customer ID different? Why have both?**
 > * Customer ID uniquely identifies customers
 > * Email ID uniquely identifies email addresses
 > * They will not always be the same, as customers have the ability to update their email address.
