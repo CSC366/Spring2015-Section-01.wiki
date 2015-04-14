@@ -72,10 +72,12 @@ Type | Attribute
 ## Relationship Sets
 
 ### BelongsTo (EmailMessage, EmailCampaign)
-_Many-to-one_
+_Many-to-one relationship_  
+_Identifying relationship for EmailMessage_
 
 ### SentTo (EmailMessage, EmailAddress)
-_Many-to-one relationship_
+_Many-to-one relationship_  
+_Identifying relationship for EmailMessage_
 
 Type | Attribute
 --- | ---
