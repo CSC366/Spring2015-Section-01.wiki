@@ -12,7 +12,7 @@ Email Address(**_Email Id_**, Email Domain)
 
 Campaign(**_Audience_**, **_Campaign Name_**)
 
-Event(Event Type Id, Event Type Name, Event Date)
+Event(**_Event Type Id_**, Event Type Name, Event Date)
 
 Link(Link Name, **_URL_**)
 
