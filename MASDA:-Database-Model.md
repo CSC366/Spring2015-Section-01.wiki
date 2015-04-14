@@ -27,27 +27,27 @@ Devices(Serial Number)
 Emails(Version, Subject Line, Deployment, Date, Deployment Id)
   
 ## Relationship sets
-Customer/ Customer Account:
+Customer/ Customer Account: One-to-One
 
-Customer Account/ Registration:
+Customer Account/ Registration: Many-to-Many
 
-Registration/ Stores:
+Registration/ Stores: Many-to-One
 
-Registration/ Devices:
+Registration/ Devices: Many-to-One
 
-Registration/ Model:
+Registration/ Model: Many-to-One
 
-Devices/ Model:
+Devices/ Model: Many-to-One
 
-Customer Account/ Email Address:
+Customer Account/ Email Address: One-to-Many
 
-Email Address/ Emails:
+Email Address/ Emails: One-to-Many
 
-Emails/ Campaign:
+Emails/ Campaign: Many-to-One
 
-Emails/ Event:
+Emails/ Event: One-to-Many
 
-Event/ Link: 
+Event/ Link: Many-to-One
 
 
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
