@@ -40,7 +40,7 @@ String | DeviceName
 String | Carrier
 
 ### Customers
-_Weak Entity Set_
+_Weak Entity Set_  
 _CustomerID is a discriminating attribute_
 
 Type | Attribute
