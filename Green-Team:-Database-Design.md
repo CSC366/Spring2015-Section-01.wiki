@@ -64,9 +64,51 @@ Int | RegistrationSourceID
 String | RegistrationSourceName
 
 ### EmailMessages
+_Weak Entity Set_
+
 Type | Attribute
 --- | ---
 
 ## Relationship Sets
 
+### BelongsTo (EmailMessage, EmailCampaign)
+_Many-to-one_
+
+### SentTo (EmailMessage, EmailAddress)
+_Many-to-one relationship_
+
+Type | Attribute
+--- | ---
+Int | **DeploymentId**
+Date | DeploymentDate
+
+### IsTypeOf (Event, EventType)
+_Many-to-one relationship_
+
+### HasA (Customer, EmailAddress)
+_One-to-many relationship_
+
+### Purchases (Customer, Devices)
+_Many-to-many relationship_
+
+Type | Attribute
+--- | ---
+Date | PurchaseDate
+String | PurchaseStoreName
+String | PurchaseStoreState
+String | PurchaseStoreCity
+Boolean | EcommFlag
+
+### Makes (Customer, Registration)
+_One-to-many relationship_
+
+### Contains (Registration, Device)
+_Many-to-one relationship_
+
+### IsKindOf (Device, DeviceModel)
+_Many-to-one relationship_
+
 ## Aggregates
+
+###Creates (SentTo, Event)
+_Many-to-many relationship_
