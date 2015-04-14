@@ -1,6 +1,5 @@
 # Initial E-R Model
-
-![](https://cloud.githubusercontent.com/assets/4530489/7100644/7533e046-dfe2-11e4-890d-d9dfe26cfaf2.jpg)
+![](http://i.imgur.com/JIVkFHN.jpg)
 
 ### Email Campaigns
 String Campaign Name  
