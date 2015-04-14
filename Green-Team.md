@@ -9,4 +9,4 @@
 
 ## Links
 * [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
-* [E-R Model](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Entity-Relationship-Model)
+* [Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design)
