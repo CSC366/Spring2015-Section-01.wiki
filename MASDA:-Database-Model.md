@@ -20,11 +20,11 @@ Link(Link Name, **_URL_**)
 
 Customer(Income, Zip, State, Gender, Language)
 
-Registration(**_Reg Source Id_**, Reg Source Name, Reg Date)
+Registration(Reg Source Id, Reg Source Name, Reg Date)
 
-Devices(**_Serial Number_**)
+Devices(Serial Number)
 
-Emails(**_Version_**, **_Subject Line_**, Deployment, Date, Deployment Id)
+Emails(Version, Subject Line, Deployment, Date, Deployment Id)
   
   
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
