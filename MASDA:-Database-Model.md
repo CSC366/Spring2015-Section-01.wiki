@@ -12,8 +12,6 @@ Email Address(**_Email Id_**, Email Domain)
 
 Campaign(**_Audience_**, **_Campaign Name_**)
 
-Event(**_Event Type Id_**, Event Type Name, Event Date)
-
 Link(Link Name, **_URL_**)
 
 ## Weak Entity Sets
@@ -25,6 +23,8 @@ Registration(Reg Source Id, Reg Source Name, Reg Date)
 Devices(Serial Number)
 
 Emails(Version, Subject Line, Deployment, Date, Deployment Id)
+
+Event(Event Type Id, Event Type Name, Event Date)
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
 Customer/ Customer Account: One-to-One, Weak, none
