@@ -18,6 +18,12 @@
 > * More products = higher tier
 > * Based on number of products registered
 
+* ** How are Email ID and Customer ID different? Why have both?**
+> * Customer ID uniquely identifies customers
+> * Email ID uniquely identifies email addresses
+> * They will not always be the same, as customers have the ability to update their email address.
+>    * This means that one Customer ID may relate to 2+ Email IDs
+
 ## Device Registration Data
 * **Do device registrations have a source? Or is that only for accounts?**
 > Devices can be registered in store or online. Same thing goes for customer accounts.
