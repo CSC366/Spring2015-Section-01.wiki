@@ -1,3 +1,5 @@
+## E-R Diagram
+
 ![](https://cloud.githubusercontent.com/assets/4530489/7131921/22c774d6-e239-11e4-99aa-79b1fea5ad27.png)
 
 ## Entity Sets
