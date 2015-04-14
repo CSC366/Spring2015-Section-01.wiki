@@ -26,28 +26,28 @@ Devices(Serial Number)
 
 Emails(Version, Subject Line, Deployment, Date, Deployment Id)
   
-## Relationship sets
-Customer/ Customer Account: One-to-One
+## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
+Customer/ Customer Account: One-to-One, Weak, none
 
-Customer Account/ Registration: Many-to-Many
+Customer Account/ Registration: Many-to-Many, Weak, none
 
-Registration/ Stores: Many-to-One
+Registration/ Stores: Many-to-One, Strong, Purchase Date
 
-Registration/ Devices: Many-to-One
+Registration/ Devices: Many-to-One, Weak, none
 
-Registration/ Model: Many-to-One
+Registration/ Model: Many-to-One, Strong, none
 
-Devices/ Model: Many-to-One
+Devices/ Model: Many-to-One, Strong, none
 
-Customer Account/ Email Address: One-to-Many
+Customer Account/ Email Address: One-to-Many, Strong, none
 
-Email Address/ Emails: One-to-Many
+Email Address/ Emails: One-to-Many, Weak, none
 
-Emails/ Campaign: Many-to-One
+Emails/ Campaign: Many-to-One, Strong, none
 
-Emails/ Event: One-to-Many
+Emails/ Event: One-to-Many, Strong, none
 
-Event/ Link: Many-to-One
+Event/ Link: Many-to-One, Strong, none
 
 
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
