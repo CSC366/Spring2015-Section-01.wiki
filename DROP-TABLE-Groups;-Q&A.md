@@ -1,21 +1,22 @@
 # DROP TABLE Groups; Q&A
 
 ## Specific Questions
-**Device Reg: Can multiple devices be registered in the same registration?**
+* Account Reg: Can a given Customer ID have multiple Email IDs?
+    * Yes
+* Device Reg: Can one device be registered multiple times?
+Yes
+* Device Reg: What is meant by “Number of registrations”?
+    * Is this the customers total registration of all time?
+        * Should be the same across all registrations for a given customer
+* Device Data: Are model numbers unique? Universe Tablet V1 (model is V1) and Planet Tablet V1 (model is V1)
+    * device model is unique in data set 4
+* General: If data like number of registrations is considered not trusted do you even model it or just throw it out?
+    * want to keep the data because we don’t know if it is useful in the future. we need to be 100% sure
+* Device Reg: Are serial numbers always unique across all device models?
+    * N/A serial number can be null
+* Device Reg: What is “Purchase Store Name/State/City” for ecommerce?
+    * All are nullable fields
 
-**Account Reg: Can a given Customer ID have multiple account registrations?**
-
-**Email Event Data: Is version for the specific campaign or campaign and audience together?**
-
-**Email Event Data: What is subject line connected to? Same for every version? Campaign? Audience?**
-
-**Device Data: What do devices names look like? Are they the same for all modes in a device family? ie Color, storage size, carrier**
-
-**Account Reg: Registration Source and Name - are they shared between Account and Device Registration or are they unique?**
-
-**Email Event Data: Is Deployment Date linked to each email? (Exact time it was sent?) Or was it the time the batch was sent?**
-
-**Email Event Data: Is the “Event Type ID” unique to each type?**
 
 ## Other Questions and Notes
 
