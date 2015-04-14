@@ -69,6 +69,7 @@
 >    * Customer ID, Campaign Name, Deployment ID, Event Type ID defines a unique event
 
 * **Email can and will have multiple links**
+> For a given campaign, an email may have 10-20 links
 
 * **Click to Open Rate and Click Rate have identical descriptions, can you distinguish between them?**
 > Under the first report, Click to Open Rate should be "Unique Emails Clicked/Unique Emails OPENED"
@@ -85,7 +86,6 @@
 
 ## Device Data
 * **Device model**
-
   > Unique across all models, but not in data overall
 
 # Other
