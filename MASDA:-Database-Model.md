@@ -2,7 +2,7 @@
 ![](http://puu.sh/hd9YW/3179401328.png)
 
 ## Entity Sets (Primary keys in italics and bold)
-Customer Account(_Customer Id_, Permission, Reg Date, Customer Tier, Number Registrations)
+Customer Account(**_Customer Id_**, Permission, Reg Date, Customer Tier, Number Registrations)
 
 Stores(**_Store Name_**, Store State, Store City, Ecomm Flag)
 
