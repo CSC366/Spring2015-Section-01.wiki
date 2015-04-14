@@ -26,5 +26,28 @@ Devices(Serial Number)
 
 Emails(Version, Subject Line, Deployment, Date, Deployment Id)
   
-  
+## Relationship sets
+Customer/ Customer Account:
+
+Customer Account/ Registration:
+
+Registration/ Stores:
+
+Registration/ Devices:
+
+Registration/ Model:
+
+Devices/Model:
+
+Customer Account/ Email Address:
+
+Email Address/ Emails:
+
+Emails/Campaign:
+
+Emails/Event:
+
+Event/Link: 
+
+
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
