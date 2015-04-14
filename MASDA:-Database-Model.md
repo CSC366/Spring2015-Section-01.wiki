@@ -1,20 +1,20 @@
 # Database Model  
 ![](http://puu.sh/hd9YW/3179401328.png)
 
-## Entity Sets (Primary keys in italics)
+## Entity Sets (Primary keys in italics and bold)
 Customer Account(_Customer Id_, Permission, Reg Date, Customer Tier, Number Registrations)
 
-Stores(_Store Name_, Store State, Store City, Ecomm Flag)
+Stores(**_Store Name_**, Store State, Store City, Ecomm Flag)
 
-Model(_Device Model_, Device Name, Device Type, Carrier)
+Model(**_Device Model_**, Device Name, Device Type, Carrier)
 
-Email Address(_Email Id_, Email Domain)
+Email Address(**_Email Id_**, Email Domain)
 
-Campaign(_Audience_, _Campaign Name_)
+Campaign(**_Audience_**, **_Campaign Name_**)
 
 Event(Event Type Id, Event Type Name, Event Date)
 
-Link(Link Name, _URL_)
+Link(Link Name, **_URL_**)
 
 ## Weak Entity Sets
 
