@@ -37,17 +37,17 @@ Registration/ Devices:
 
 Registration/ Model:
 
-Devices/Model:
+Devices/ Model:
 
 Customer Account/ Email Address:
 
 Email Address/ Emails:
 
-Emails/Campaign:
+Emails/ Campaign:
 
-Emails/Event:
+Emails/ Event:
 
-Event/Link: 
+Event/ Link: 
 
 
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
