@@ -1,10 +1,12 @@
 # DROP TABLE Groups;
 
 ## Team Members
-* Michael Slevin
-* Scott Tucker
-* Jenna Murphy
-* Brian Holland
-* Stefan Bonilla
+* [Michael Slevin](https://github.com/mslevin)
+* [Scott Tucker](https://github.com/srtucker)
+* [Jenna Murphy](https://github.com/JMurph14)
+* [Brian Holland](https://github.com/bmh0426)
+* [Stefan Bonilla](https://github.com/StefanBonilla)
 
 ## [Customer Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-Q&A)
+
+## [E-R Model](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-E-R-Model)
