@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/4530489/7131835/688b2d92-e238-11e4-9852-c25e6c1ddd89.png)
+![](https://cloud.githubusercontent.com/assets/4530489/7131921/22c774d6-e239-11e4-99aa-79b1fea5ad27.png)
 
 ## Entity Sets
 
@@ -40,9 +40,6 @@ String | DeviceName
 String | Carrier
 
 ### Customers
-_Weak Entity Set_  
-_CustomerID is a discriminating attribute_
-
 Type | Attribute
 --- | ---
 Int | **CustomerID**
