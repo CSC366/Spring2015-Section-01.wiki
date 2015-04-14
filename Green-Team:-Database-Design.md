@@ -1,4 +1,4 @@
-![](http://i.imgur.com/paZWUtR.jpg)
+![](https://cloud.githubusercontent.com/assets/4530489/7131835/688b2d92-e238-11e4-9852-c25e6c1ddd89.png)
 
 ## Entity Sets
 
@@ -9,6 +9,9 @@ String | **CampaignName**
 String | **Audience**
 String | **Version**
 String | **SubjectLine**
+
+### EmailMessages
+_Weak Entity Set_
 
 ### Events
 Type | Attribute
@@ -37,6 +40,9 @@ String | DeviceName
 String | Carrier
 
 ### Customers
+_Weak Entity Set_
+_CustomerID is a discriminating attribute_
+
 Type | Attribute
 --- | ---
 Int | **CustomerID**
@@ -62,12 +68,6 @@ Date | RegistrationDate
 Int | **RegistrationID**
 Int | RegistrationSourceID
 String | RegistrationSourceName
-
-### EmailMessages
-_Weak Entity Set_
-
-Type | Attribute
---- | ---
 
 ## Relationship Sets
 
