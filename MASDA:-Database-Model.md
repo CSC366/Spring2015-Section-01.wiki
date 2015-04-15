@@ -26,7 +26,7 @@ Devices(Serial Number [String])
 
 Emails(Version [Int], Subject Line [String], Deployment Date [Date], Deployment Id [String])
 
-Event(Event Type Id [String], Event Type Name [String], Event Date [DATE])
+Event(Event Type Id [String], Event Type Name [String], Event Date [DATETIME])
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
 Customer/ Customer Account: One-to-One, Weak, none
