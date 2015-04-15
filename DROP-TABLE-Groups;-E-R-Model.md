@@ -4,7 +4,7 @@
 
 ## Entities
 * Registration_Sources(Registration Source ID, Registration Source Name)
-* Customers(Customer ID, Zip, State, Gender, Income Level, Permission, Language, Registration Date, * * * * Customer Tier, Number of Registrations)
+* Customers(Customer ID, Zip, State, Gender, Income Level, Permission, Language, Registration Date, Customer Tier, Number of Registrations)
 * Email_Addresses(Email ID, Email Domain)
 * Device_Models(Device Model, Device Name, Device Type, Carrier)
 * Stores(Purchase Store Name, Purchase Store State, Purchase Store City)
