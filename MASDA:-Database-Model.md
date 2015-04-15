@@ -1,30 +1,32 @@
+
+***
 # Database Model  
 ![](http://puu.sh/hddMt/3d199e0698.png)
 
 ## Entity Sets (Primary keys in italics and bold)
-Customer Account(**_Customer Id_**, Permission, Reg Date, Customer Tier, Number Registrations)
+Customer Account(**_Customer Id_** [String], Permission [String], Reg Date [DATE], Customer Tier [String], Number Registrations [Int])
 
-Stores(**_Store Name_**, Store State, Store City, Ecomm Flag)
+Stores(**_Store Name_** [String], Store State [String], Store City [String], Ecomm Flag [Int])
 
-Model(**_Device Model_**, Device Name, Device Type, Carrier)
+Model(**_Device Model_** [String], Device Name [String], Device Type [String], Carrier [String])
 
-Email Address(**_Email Id_**, Email Domain)
+Email Address(**_Email Id_** [Int], Email Domain [String])
 
-Campaign(**_Audience_**, **_Campaign Name_**)
+Campaign(**_Audience_** [String], **_Campaign Name_** [String])
 
-Link(Link Name, **_URL_**)
+Link(Link Name [String], **_URL_** [String])
 
 ## Weak Entity Sets
 
-Customer(Income, Zip, State, Gender, Language)
+Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
-Registration(Reg Source Id, Reg Source Name, Reg Date)
+Registration(Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
 
-Devices(Serial Number)
+Devices(Serial Number [String])
 
-Emails(Version, Subject Line, Deployment, Date, Deployment Id)
+Emails(Version [Int], Subject Line [String], Deployment Date [Date], Deployment Id [String])
 
-Event(Event Type Id, Event Type Name, Event Date)
+Event(Event Type Id [String], Event Type Name [String], Event Date [DATE])
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
 Customer/ Customer Account: One-to-One, Weak, none
