@@ -3,14 +3,14 @@
 ![DROP TABLE Groups; E-R Model](http://i.imgur.com/E2Kl3Cn.png)
 
 ## Entities
-* Registration_Sources(Registration Source ID, Registration Source Name)
-* Customers(Customer ID, Zip, State, Gender, Income Level, Permission, Language, Registration Date, Customer Tier, Number of Registrations)
-* Email_Addresses(Email ID, Email Domain)
-* Device_Models(Device Model, Device Name, Device Type, Carrier)
-* Stores(Purchase Store Name, Purchase Store State, Purchase Store City)
-* Device_Registrations(Registration ID, Registration Date, Ecomm Flag, Purchase Date, Serial Number)
-* Email_Campaign(Audience, Campaign Name, Version, Subject Line, Deployment Date)
-* Email_Event_Type(Event Type ID, Event Type Name)
+* Registration_Sources(Registration Source ID (String), Registration Source Name (String))
+* Customers(Customer ID (String), Zip (Int), State (String), Gender (String), Income Level  (String), Permission (Boolean), Language (String), Registration Date (Date), Customer Tier (String), Number of Registrations (Int))
+* Email_Addresses(Email ID (String), Email Domain (String))
+* Device_Models(Device Model (String), Device Name (String), Device Type (String), Carrier (String))
+* Stores(Purchase Store Name (String), Purchase Store State (String), Purchase Store City (String))
+* Device_Registrations(Registration ID (String), Registration Date (Date), Ecomm Flag (Boolean), Purchase Date (Date), Serial Number (String))
+* Email_Campaign(Audience (String), Campaign Name (String), Version (String), Subject Line (String), Deployment Date (Date))
+* Email_Event_Type(Event Type ID (String), Event Type Name (String))
 
 ## Relationships
 * Cust_Reg_via(Customers, Registration_Sources)
@@ -34,10 +34,10 @@
 * Email_Sent(Email_Addresses, Email_Campaign)
     * Many-to-many
     * Attributes:
-        * Deployment ID
+        * Deployment ID (String)
 * Email_Action(aggregate Email_Sent(Email_Addresses, Email_Campaign), Email_Event_Type)
 Many-to-many
     * Attributes:
-        * Event Date
-        * Link Name
-        * URL
+        * Event Date (Date)
+        * Link Name (String)
+        * URL (String)
