@@ -14,7 +14,7 @@ Email Address(**_Email Id_** [Int], Email Domain [String])
 
 Campaign(**_Audience_** [String], **_Campaign Name_** [String])
 
-Link(Link Name [String], **_URL_** [String])
+Link(**Link Name** [String], **_URL_** [String])
 
 ## Weak Entity Sets
 
