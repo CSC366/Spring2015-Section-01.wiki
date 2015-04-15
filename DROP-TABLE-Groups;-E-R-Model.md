@@ -11,6 +11,7 @@
 * Device_Registrations(Registration ID (String), Registration Date (Date), Ecomm Flag (Boolean), Purchase Date (Date), Serial Number (String))
 * Email_Campaign(Audience (String), Campaign Name (String), Version (String), Subject Line (String), Deployment Date (Date))
 * Email_Event_Type(Event Type ID (String), Event Type Name (String))
+* Email_Link(URL (String), Link Name (String))
 
 ## Relationships
 * Cust_Reg_via(Customers, Registration_Sources)
@@ -39,5 +40,4 @@
 Many-to-many
     * Attributes:
         * Event Date (Date)
-        * Link Name (String)
-        * URL (String)
+      
