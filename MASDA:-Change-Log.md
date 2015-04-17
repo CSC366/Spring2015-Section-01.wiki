@@ -10,5 +10,5 @@ Version 1.0.1
 - Changed entity set Registration from a weak entity set to a strong entity set  
 - Added attribute Reg ID to entity set Registration  
 - Added constraint from entity set Registration to entity set Model  
-- Changed entity set Stores from a strong entity set to a weak entity set
+- Changed entity set Stores from a strong entity set to a weak entity set  
 *Updated March 17, 2015  
