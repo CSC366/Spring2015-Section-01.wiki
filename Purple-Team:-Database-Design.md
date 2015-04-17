@@ -2,3 +2,6 @@
 
 
 [Functional Dependencies](https://docs.google.com/document/d/1uxLf8cx0815i65gBmi_6mPMfub0gDbhOqfLlcj-NAOI/edit?usp=sharing)
+
+
+[Change Log](https://docs.google.com/document/d/1eBoazh8Th-gkY6-LTBuSDTE9vnyZRNqsR5eemBXBjmY/edit?usp=sharing)
