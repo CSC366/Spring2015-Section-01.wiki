@@ -18,7 +18,6 @@
   Name  
   Type  
   Carrier  
-  Serial Number  
 * __Customer:__  
   CustomerID(Primary Key)  
   (EmailID)removed  
@@ -59,6 +58,7 @@
   Purchase Store State  
   Purchase Store City  
   Ecomm Flag  
+  Serial Number  
 
 ## List of Relationship Sets
 * __Has(Registrations, DeviceModels)(Many-to-One):__
