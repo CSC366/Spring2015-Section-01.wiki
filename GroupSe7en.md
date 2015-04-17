@@ -21,7 +21,7 @@
   Serial Number  
 * __Customer:__  
   CustomerID(Primary Key)  
-  EmailID  
+  (EmailID)removed  
   ZIP  
   State  
   Gender  
