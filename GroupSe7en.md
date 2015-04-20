@@ -16,10 +16,10 @@
 
 ## List of Entity Sets
 * __Device Details:__  
-  Model(Primary Key)  
-  Name  
-  Type  
-  Carrier  
+  [INT]Model(Primary Key)  
+  [VARCHAR[50]]Name  
+  [VARCHAR[6]]Type  
+  [VARCHAR[20]]Carrier  
 * __Customer:__  
   CustomerID(Primary Key)  
   (EmailID)removed  
