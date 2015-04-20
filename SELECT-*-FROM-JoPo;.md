@@ -116,5 +116,7 @@
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
 
+## Change Log
+
 ## Questions
 [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Q&A)
