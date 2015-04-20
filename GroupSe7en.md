@@ -18,29 +18,38 @@
 ## List of Entity Sets
 * __Device Details:__  
 
-  | Type        | Attribute |
-  | ----------- | --------- |
-  | INT | Model(Primary Key) |  
-  | VARCHAR[50] | Name |  
-  | VARCHAR[6] | Type |  
-  | VARCHAR[20] | Carrier |  
+  Type        | Attribute 
+  ----------- | --------- 
+  INT | Model(Primary Key)   
+  VARCHAR[50] | Name   
+  VARCHAR[6] | Type   
+  VARCHAR[20] | Carrier   
 * __Customer:__  
-  CustomerID(Primary Key)  
-  (EmailID)removed  
-  ZIP  
-  State  
-  Gender  
-  Income Level  
-  Permission  
-  Language  
-  Registration Date  
-  Email Domain (moved to EmailID)  
-  Customer Tier  
-  Number of Registrations  
+
+  Type        | Attribute 
+  ----------- | --------- 
+  VARCHAR[30] | CustomerID(Primary Key)  
+  XXXXX | (EmailID)removed  
+  INT | ZIP  
+  CHAR[2] | State  
+  CHAR[1] | Gender  
+  VARCHAR[25] | Income Level  
+  VARCHAR[6] | Permission  
+  VARCHAR[20] | Language  
+  DATE | Registration Date  
+  XXXXX | Email Domain (moved to EmailID)  
+  VARCHAR[25] | Customer Tier  
+  INT | Number of Registrations  
 * __Registration Sources:__  
-  Registration Source ID(Primary Key)  
-  Registration Source Name  
+  
+  Type        | Attribute
+  ----------- | ---------
+  INT | Registration Source ID(Primary Key)  
+  VARCHAR[20] | Registration Source Name  
 * __Email ID's:__  
+
+  Type        | Attribute
+  ----------- | ---------
   EmailID(Primary Key) 
   Email Domain
 * __Campaigns:__  
@@ -59,13 +68,16 @@
 * __URL's:__  
   URL(Primary Key)  
 * __Device Registrations__  
-  Registration ID(Primary Key)  
-  Purchase Date  
-  Purchase Store Name  
-  Purchase Store State  
-  Purchase Store City  
-  Ecomm Flag  
-  Serial Number  
+
+  Type        | Attribute
+  ----------- | ---------
+  INT | Registration ID(Primary Key)  
+  DATE | Purchase Date  
+  VARCHAR[50] | Purchase Store Name  
+  CHAR[2] | Purchase Store State  
+  VARCHAR[30] | Purchase Store City  
+  BOOLEAN | Ecomm Flag  
+  INT | Serial Number  
 
 ## List of Relationship Sets
 * __Has(Registrations, DeviceModels)(Many-to-One):__
