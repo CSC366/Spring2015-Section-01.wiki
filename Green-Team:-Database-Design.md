@@ -1,3 +1,5 @@
+* [Functional Dependencies](#functional-dependencies)
+
 ## Functional Dependencies
 
 ### Account Registration
