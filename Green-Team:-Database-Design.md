@@ -1,4 +1,8 @@
 * [Functional Dependencies](#functional-dependencies)
+* [E-R Diagram](#e-r-diagram)
+* [Entity Sets](#entity-sets)
+* [Relationship Sets](#relationship-sets)
+* [Aggregates](#aggregates)
 
 ## Functional Dependencies
 
