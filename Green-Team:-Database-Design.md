@@ -1,3 +1,22 @@
+## Functional Dependencies
+
+### Account Registration
+* (Customer ID) → (Registration Source ID, Registration Source Name, ZIP, State, Gender, Income Level, Permission, Language, Registration Date, Customer Tier)
+* (Email ID) → (Customer ID, Email Domain)
+* (Registration Source ID) → (Registration Source Name)
+
+### Device Registration
+* (Registration ID) → (Customer ID, Registration Source ID, Registration Source Name, Device Model, Serial Number, Purchase Date, Purchase Store Name, Purchase State, Purchase City, Ecomm Flag, Registration Date)
+* (Customer ID) → (Number of Registrations)
+* (Registration Source ID) → (Registration Source Name)
+* (Serial Number) → (Device Model)
+
+### Email Event
+* (Event Type ID) → (Event Type Name)
+
+### Device Data
+* (Device Model) → (Device Name, Device Type, Carrier)
+
 ## E-R Diagram
 
 ![](https://cloud.githubusercontent.com/assets/4530489/7131921/22c774d6-e239-11e4-99aa-79b1fea5ad27.png)
