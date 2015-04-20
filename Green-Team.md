@@ -8,5 +8,6 @@
 * Tim Mendez
 
 ## Links
+* [Change Log](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Change-Log)
 * [Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design)
 * [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
