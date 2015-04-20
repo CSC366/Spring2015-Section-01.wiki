@@ -5,12 +5,14 @@
 * Brandon Livitski
 * Max Linsenbard
 
-# Lab 2
-## Simplified Database Design
+## Simplified Database Design (Lab 1)
 [Simple Database Design Image](http://i.imgur.com/qapWaYN.png)
 
-## Database Design Document
+## Database Design Document (Lab 2)
 [ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/552b0de4-2044-4e28-81af-69180a00ce7d)
+
+## Database Redesign (Lab 3)
+[ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/5535433a-cb90-4e9e-a1e3-68410a00c8b8)
 
 ## List of Entity Sets
 * __Device Details:__  
