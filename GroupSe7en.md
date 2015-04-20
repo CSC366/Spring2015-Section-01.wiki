@@ -42,7 +42,7 @@
 * __Campaigns:__  
   Campaign Name(Primary Key)  
   Audience  
-* __Emails:__  
+* __EmailMessages:__  
   Deployment ID(Primary Key)  
   Deployment Date  
   Subject Line  
