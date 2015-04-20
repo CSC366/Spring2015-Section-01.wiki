@@ -113,6 +113,14 @@
   * one to many
   * Deployment participates in Campaign
 
+## Functional Dependencies
+### Account Registration Data
+> EmailID, Registration Date → CustomerID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
+### Device Registration Data
+### Email Event Data
+### Device Data 
+
+
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
 
