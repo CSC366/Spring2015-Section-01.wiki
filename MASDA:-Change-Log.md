@@ -16,4 +16,6 @@ Version 1.0.1
   
 Version 1.0.2  
 - Edited Functional Dependencies Table  
+- Split entity set Events to Events and Event Type ID  
+- Split entity set Model to Model and Carrier  
 *Updated March 20, 2015  
