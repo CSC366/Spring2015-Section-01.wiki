@@ -30,14 +30,15 @@
   Permission  
   Language  
   Registration Date  
-  Email Domain  
+  Email Domain (moved to EmailID)  
   Customer Tier  
   Number of Registrations  
 * __Registration Sources:__  
   Registration Source ID(Primary Key)  
   Registration Source Name  
 * __Email ID's:__  
-  EmailID(Primary Key)  
+  EmailID(Primary Key) 
+  Email Domain
 * __Campaigns:__  
   Campaign Name(Primary Key)  
   Audience  
