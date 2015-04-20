@@ -114,18 +114,21 @@
   * Deployment participates in Campaign
 
 ## Functional Dependencies
+
 ### Account Registration Data
    * EmailID, Registration Date → CustomerID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
    * CustomerID, Registration Date → EmailID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
    * EmailID → CustomerID, Email Domain
    * CustomerID → Permission, Language, Customer Tier, Gender, Zip, State, Income Level
    * Registration Source ID → Registration Source Name
+
 ### Device Registration Data
    * Registration ID → Registration Source Name, Device Model, Serial Number, Purchase Date, Purchase Store Name, Purchase Store City, Ecomm Flag, Registration Date, CustomerID
    * Registration Source ID → Registration Source Name
    * Purchase Store Name → Purchase Store State, Purchase Store City, Ecomm Flag
    * CustomerId → Number of Registrations
    * Serial Number → Device Model, Purchase Date, Purchase Store Name, Purchase Store City, Purchase Store State, Ecomm Flag
+
 ### Email Event Data
    * EmailID, Campaign Name, Deployment Date, Event Type Name → Event Type ID
    * Event Type ID, Link Name, URL → Event Type Name
