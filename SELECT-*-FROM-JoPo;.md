@@ -116,16 +116,33 @@
 ## Functional Dependencies
 ### Account Registration Data
    * EmailID, Registration Date → CustomerID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
-
+   * CustomerID, Registration Date → EmailID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
+   * EmailID → CustomerID, Email Domain
+   * CustomerID → Permission, Language, Customer Tier, Gender, Zip, State, Income Level
+   * Registration Source ID → Registration Source Name
 ### Device Registration Data
+   * Registration ID → Registration Source Name, Device Model, Serial Number, Purchase Date, Purchase Store Name, Purchase Store City, Ecomm Flag, Registration Date, CustomerID
+   * Registration Source ID → Registration Source Name
+   * Purchase Store Name → Purchase Store State, Purchase Store City, Ecomm Flag
+   * CustomerId → Number of Registrations
+   * Serial Number → Device Model, Purchase Date, Purchase Store Name, Purchase Store City, Purchase Store State, Ecomm Flag
 ### Email Event Data
-### Device Data 
+   * EmailID, Campaign Name, Deployment Date, Event Type Name → Event Type ID
+   * Event Type ID, Link Name, URL → Event Type Name
+   * Campaign Name, Version, Deployment ID → Subject Line, Audience
+   * EmailID, Event Date, Deployment ID, Event Type ID → Campaign
+   * EmailID → Audience
+   * Deployment ID → Deployment Date
+   * Link Name → URL
 
+### Device Data 
+   * Device Name, Carrier → Device Model, Device Type
 
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
 
 ## Change Log
+* Added functional dependencies 
 
 ## Questions
 [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Q&A)
