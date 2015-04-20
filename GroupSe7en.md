@@ -16,7 +16,7 @@
 
 ## List of Entity Sets
 * __Device Details:__  
-  |-----|:-----:|---:|
+  | ----- |:-----:| ---:|
   |INT|Model(Primary Key)|  
   |VARCHAR[50]|Name|  
   |VARCHAR[6]|Type|  
