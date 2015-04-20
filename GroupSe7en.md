@@ -5,11 +5,7 @@
 * Brandon Livitski
 * Max Linsenbard
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
 ## Simplified Database Design (Lab 1)
 [Simple Database Design Image](http://i.imgur.com/qapWaYN.png)
 
@@ -18,11 +14,15 @@
 
 ## Database Redesign (Lab 3)
 [ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/5535433a-cb90-4e9e-a1e3-68410a00c8b8)
-
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 ## List of Entity Sets
 * __Device Details:__  
   | Type        | Attribute |
-  | ----------- | -------- |
+  | ----------- | --------- |
   | INT | Model(Primary Key) |  
   | VARCHAR[50] | Name |  
   | VARCHAR[6] | Type |  
