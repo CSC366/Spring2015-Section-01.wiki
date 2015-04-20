@@ -115,7 +115,8 @@
 
 ## Functional Dependencies
 ### Account Registration Data
-> EmailID, Registration Date → CustomerID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
+   * EmailID, Registration Date → CustomerID, Registration Source ID, Registration Source Name, Zip, State, Gender, Income Level, Permission, Language, Email Domain, Customer Tier
+
 ### Device Registration Data
 ### Email Event Data
 ### Device Data 
