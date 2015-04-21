@@ -53,20 +53,35 @@
   EmailID(Primary Key) 
   Email Domain
 * __Campaigns:__  
-  Campaign Name(Primary Key)  
-  Audience  
+
+  Type        | Attribute
+  ----------- | ---------
+   | Campaign Name(Primary Key)  
+   | Audience  
 * __EmailMessages:__  
-  Deployment ID(Primary Key)  
-  Deployment Date  
-  Subject Line  
-  Version  
+
+  Type        | Attribute
+  ----------- | ---------
+   | Deployment ID(Primary Key)  
+   | Deployment Date  
+   | Subject Line  
+   | Version  
 * __Events:__  
-  Event Type ID(Primary Key)  
-  Event Type Name  
+
+  Type        | Attribute
+  ----------- | ---------
+   | Event Type ID(Primary Key)  
+   | Event Type Name  
 * __Links:(Weak)__  
-  Link Name(Pseudo-Id)  
+
+  Type        | Attribute
+  ----------- | ---------
+   | Link Name(Pseudo-Id)  
 * __URL's:__  
-  URL(Primary Key)  
+
+  Type        | Attribute
+  ----------- | ---------
+   | URL(Primary Key)  
 * __Device Registrations__  
 
   Type        | Attribute
