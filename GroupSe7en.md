@@ -50,38 +50,38 @@
 
   Type        | Attribute
   ----------- | ---------
-  EmailID(Primary Key) 
-  Email Domain
+  INT | EmailID(Primary Key) 
+  VARCHAR[20] | Email Domain
 * __Campaigns:__  
 
   Type        | Attribute
   ----------- | ---------
-   | Campaign Name(Primary Key)  
-   | Audience  
+  VARCHAR[50] | Campaign Name(Primary Key)  
+  INT | Audience  
 * __EmailMessages:__  
 
   Type        | Attribute
   ----------- | ---------
-   | Deployment ID(Primary Key)  
-   | Deployment Date  
-   | Subject Line  
-   | Version  
+  INT | Deployment ID(Primary Key)  
+  DATE | Deployment Date  
+  VARCHAR[100] | Subject Line  
+  VARCHAR[50] | Version  
 * __Events:__  
 
   Type        | Attribute
   ----------- | ---------
-   | Event Type ID(Primary Key)  
-   | Event Type Name  
+  INT | Event Type ID(Primary Key)  
+  VARCHAR[50] | Event Type Name  
 * __Links:(Weak)__  
 
   Type        | Attribute
   ----------- | ---------
-   | Link Name(Pseudo-Id)  
+  VARCHAR[50] | Link Name(Pseudo-Id)  
 * __URL's:__  
 
   Type        | Attribute
   ----------- | ---------
-   | URL(Primary Key)  
+  VARCHAR[255] | URL(Primary Key)  
 * __Device Registrations__  
 
   Type        | Attribute
