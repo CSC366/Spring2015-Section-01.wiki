@@ -29,27 +29,31 @@ Emails(Version [Int], Subject Line [String], Deployment Date [Date], Deployment 
 Event(Event Type Id [String], Event Type Name [String], Event Date [DATETIME])
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
-Customer/ Customer Account: One-to-One, Weak, none
+create: One-to-One, Weak, none
 
-Customer Account/ Registration: Many-to-Many, Weak, none
+make: Many-to-Many, Weak, none
 
-Registration/ Stores: Many-to-One, Strong, Purchase Date
+Bought at: Many-to-One, Strong, Purchase Date
 
-Registration/ Devices: Many-to-One, Weak, none
+register: Many-to-One, Weak, none
 
-Registration/ Model: Many-to-One, Strong, none
+is a: Many-to-One, Strong, none
 
-Devices/ Model: Many-to-One, Strong, none
+of a: Many-to-One, Strong, none
 
-Customer Account/ Email Address: One-to-Many, Strong, none
+uses: Many-to-One, Strong, none
 
-Email Address/ Emails: One-to-Many, Weak, none
+link to: One-to-Many, Strong, none
 
-Emails/ Campaign: Many-to-One, Strong, none
+receive: One-to-Many, Weak, none
 
-Emails/ Event: One-to-Many, Strong, none
+Participate in: Many-to-One, Strong, none
 
-Event/ Link: Many-to-One, Strong, none
+generate: One-to-Many, Strong, none
+
+one of: One-to-Many, Weak, none
+
+contain: Many-to-One, Weak, none
 
 
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
