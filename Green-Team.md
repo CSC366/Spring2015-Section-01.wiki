@@ -43,7 +43,7 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 ## Logical Database Design
 
-** Customers **
+**Customers**
 * CustomerID PRIMARY KEY
 * RegSourceID
 * RegSourceName
