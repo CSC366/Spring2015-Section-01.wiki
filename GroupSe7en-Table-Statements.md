@@ -9,6 +9,7 @@ CREATE TABLE URLs (
 &nbsp;&nbsp;&nbsp;&nbsp;URL VARCHAR(255),  
 &nbsp;&nbsp;&nbsp;&nbsp;Link VARCHAR(25),  
 &nbsp;&nbsp;&nbsp;&nbsp;PRIMARY KEY (URL, Link)  
+&nbsp;&nbsp;&nbsp;&nbsp;UNIQUE (URL, Link)
 );
 
 CREATE TABLE Devices (  
@@ -29,11 +30,15 @@ CREATE TABLE Customers (
 &nbsp;&nbsp;&nbsp;&nbsp;RegDate DATE,  
 &nbsp;&nbsp;&nbsp;&nbsp;Tier VARCHAR(25),  
 &nbsp;&nbsp;&nbsp;&nbsp;NumReg INT  
+&nbsp;&nbsp;&nbsp;&nbsp;RegSrc INT
+&nbsp;&nbsp;&nbsp;&nbsp;FOREIGN KEY (RegSrc) REFERENCES RegSources(Id)
 );
 
 CREATE TABLE Emails (  
 &nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY,  
-&nbsp;&nbsp;&nbsp;&nbsp;Domain VARCHAR(20)  
+&nbsp;&nbsp;&nbsp;&nbsp;Customer INT,  
+&nbsp;&nbsp;&nbsp;&nbsp;Domain VARCHAR(20),  
+&nbsp;&nbsp;&nbsp;&nbsp;FOREIGN KEY (Customer) REFERENCES Customers(Id)  
 );  
 
 CREATE TABLE Registrations (  
@@ -47,8 +52,10 @@ CREATE TABLE Registrations (
 );
 
 CREATE TABLE Campaigns (  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY AUTO_INCREMENT,  
 &nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(50) PRIMARY KEY,  
-&nbsp;&nbsp;&nbsp;&nbsp;Audience VARCHAR(25)  
+&nbsp;&nbsp;&nbsp;&nbsp;Audience VARCHAR(25),  
+&nbsp;&nbsp;&nbsp;&nbsp;UNIQUE (Name)
 );  
 
 CREATE TABLE Messages (  
