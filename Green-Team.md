@@ -18,7 +18,7 @@
 
 ## Change Log
 
-### 4/24/15
+**04/24/15**
 * Moved Audience, Version, and SubjectLine from EmailCampaigns to EmailMessages
 * Changed Events to weak entity set
 * Added Links weak entity set
