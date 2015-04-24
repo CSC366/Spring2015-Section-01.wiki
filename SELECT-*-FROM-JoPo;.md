@@ -121,7 +121,7 @@
 * CustomerAccount participates in RegistrationLocation
 * Possesses(CustomerAccount, CustomerEmail)
   * one-to-many
-* IsSentTo(Campaign, Audience)
+* IsSentTo(Campaign, CustomerEmail)
   * one-to-many
 * Campaign participates in CustomerEmail
 * Occurs(Event, IsSentTo(CustomerEmail, Campaign))
