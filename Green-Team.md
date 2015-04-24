@@ -40,3 +40,5 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 **Device Data**
 * (Device Model) → (Device Name, Device Type, Carrier)
+
+## Logical Database Design Document
