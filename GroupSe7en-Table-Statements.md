@@ -1,64 +1,64 @@
 ### Setup 
 
 CREATE TABLE RegSources (  
-    Id INT PRIMARY KEY,  
-    Name VARCHAR(20)  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(20)  
 );
 
 CREATE TABLE URLs (  
-   URL VARCHAR(255),  
-   Link VARCHAR(25),  
-   PRIMARY KEY (URL, Link)  
+&nbsp;&nbsp;&nbsp;&nbsp;URL VARCHAR(255),  
+&nbsp;&nbsp;&nbsp;&nbsp;Link VARCHAR(25),  
+&nbsp;&nbsp;&nbsp;&nbsp;PRIMARY KEY (URL, Link)  
 );
 
 CREATE TABLE Devices (  
-   Model INT PRIMARY KEY,  
-   Name VARCHAR(50),  
-   Type VARCHAR(6),  
-   Carrier VARCHAR(20)  
+&nbsp;&nbsp;&nbsp;&nbsp;Model INT PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(50),  
+&nbsp;&nbsp;&nbsp;&nbsp;Type VARCHAR(6),  
+&nbsp;&nbsp;&nbsp;&nbsp;Carrier VARCHAR(20)  
 );  
 
 CREATE TABLE Customers (  
-   Id VARCHAR(30) PRIMARY KEY,  
-   Zip INT,  
-   State CHAR(2),  
-   Gender CHAR(1),  
-   Income VARCHAR(25),  
-   Permission VARCHAR(6),  
-   Language VARCHAR(20),  
-   RegDate DATE,  
-   Tier VARCHAR(25),  
-   NumReg INT  
+&nbsp;&nbsp;&nbsp;&nbsp;Id VARCHAR(30) PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Zip INT,  
+&nbsp;&nbsp;&nbsp;&nbsp;State CHAR(2),  
+&nbsp;&nbsp;&nbsp;&nbsp;Gender CHAR(1),  
+&nbsp;&nbsp;&nbsp;&nbsp;Income VARCHAR(25),  
+&nbsp;&nbsp;&nbsp;&nbsp;Permission VARCHAR(6),  
+&nbsp;&nbsp;&nbsp;&nbsp;Language VARCHAR(20),  
+&nbsp;&nbsp;&nbsp;&nbsp;RegDate DATE,  
+&nbsp;&nbsp;&nbsp;&nbsp;Tier VARCHAR(25),  
+&nbsp;&nbsp;&nbsp;&nbsp;NumReg INT  
 );
 
 CREATE TABLE Emails (  
-   Id INT PRIMARY KEY,  
-   Domain VARCHAR(20)  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Domain VARCHAR(20)  
 );  
 
 CREATE TABLE Registrations (  
-   Id INT PRIMARY KEY,  
-   PurchaseDate DATE,  
-   PurchaseStore VARCHAR(50),  
-   PurchaseState CHAR(2),  
-   PurchaseCity VARCHAR(30),  
-   Ecomm BOOLEAN,  
-   Serial INT  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;PurchaseDate DATE,  
+&nbsp;&nbsp;&nbsp;&nbsp;PurchaseStore VARCHAR(50),  
+&nbsp;&nbsp;&nbsp;&nbsp;PurchaseState CHAR(2),  
+&nbsp;&nbsp;&nbsp;&nbsp;PurchaseCity VARCHAR(30),  
+&nbsp;&nbsp;&nbsp;&nbsp;Ecomm BOOLEAN,  
+&nbsp;&nbsp;&nbsp;&nbsp;Serial INT  
 );
 
 CREATE TABLE Campaigns (  
-   Name VARCHAR(50) PRIMARY KEY,  
-   Audience VARCHAR(25)  
+&nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(50) PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Audience VARCHAR(25)  
 );  
 
 CREATE TABLE Messages (  
-   DeployId INT PRIMARY KEY,  
-   DeployDate DATETIME,  
-   Subject VARCHAR(50),  
-   Version VARCHAR(25)  
+&nbsp;&nbsp;&nbsp;&nbsp;DeployId INT PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;DeployDate DATETIME,  
+&nbsp;&nbsp;&nbsp;&nbsp;Subject VARCHAR(50),  
+&nbsp;&nbsp;&nbsp;&nbsp;Version VARCHAR(25)  
 );
 
 CREATE TABLE Events (  
-   TypeId PRIMARY KEY,  
-   TypeName VARCHAR(20)  
+&nbsp;&nbsp;&nbsp;&nbsp;TypeId PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;TypeName VARCHAR(20)  
 );
