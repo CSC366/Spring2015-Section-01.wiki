@@ -11,7 +11,7 @@
 * [Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design)
   * [E-R Diagram](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design#e-r-diagram)
   * [Functional Dependencies](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design#functional-dependencies)
-* [Logical Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Logical-Database-Design)
+* Logical Database Design
   * DB-setup.sql
   * DB-cleanup.sql
 * [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
