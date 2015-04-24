@@ -1,11 +1,6 @@
 # Green Team
 
-## Team Members
-* Aaron Pramana
-* Eric Tran
-* Josephine Suen
-* Scott Lam
-* Tim Mendez
+Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 ## Links
 * [Database Design (PDF)](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/GreenTeam_DatabaseRedesign.pdf)
