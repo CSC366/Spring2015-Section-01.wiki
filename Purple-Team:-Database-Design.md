@@ -1,4 +1,4 @@
-[Design Document](https://docs.google.com/document/d/15zIXMlfAzZJBsj1LPlZFwyOdZOKz3gaf8ktN_yuDrzE/edit?usp=sharing)
+[Model and Design Document](https://docs.google.com/document/d/15zIXMlfAzZJBsj1LPlZFwyOdZOKz3gaf8ktN_yuDrzE/edit?usp=sharing)
 
 [Change Log](https://docs.google.com/document/d/1eBoazh8Th-gkY6-LTBuSDTE9vnyZRNqsR5eemBXBjmY/edit?usp=sharing)
 
