@@ -1,1 +1,15 @@
-SELECT * FROM JoPo; Change Log
+**Change Log**
+
+Version 1.1
+* Created entity sets based on initial interpretation of the data schema
+* Determined relationship sets and their participation and multiplicity constraints
+
+Version 1.2
+* Split larger entities into more, smaller entities
+* Updated entity sets to reflect more complex relationships (initial diagram was too basic)
+
+Version 2.0
+* Determined Functional Dependencies for each dataset
+* Revised Entity Sets to be based on Functional Dependencies
+* Updated E-R Diagram to include aggregation for when an event occurs in relation to emails sent out for a campaign
+* Made Events a weak entity set because it determines EventType and the aggregation relationship between Campaign and CustomerEmail
