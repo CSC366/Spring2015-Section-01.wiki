@@ -11,5 +11,7 @@
 
 ## [E-R Model](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-E-R-Model)
 
+## [Change Log](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-Change-Log)
+
 
 ![](http://imgs.xkcd.com/comics/exploits_of_a_mom.png)
