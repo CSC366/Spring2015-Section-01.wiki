@@ -6,7 +6,7 @@
 * Registration_Sources(Registration Source ID (String), Registration Source Name (String))
 * Customers(Customer ID (String), Zip (Int), State (String), Gender (String), Income Level  (String), Permission (Boolean), Language (String), Registration Date (Date), Customer Tier (String), Number of Registrations (Int))
 * Email_Addresses(Email ID (String), Email Domain (String))
-* Device_Models(Device Model (String), Device Name (String), Device Type (String), Carrier (String))
+* Device_Models(Device Model (String), Device Name (String), Device Type (String))
 * Stores(Purchase Store Name (String), Purchase Store State (String), Purchase Store City (String))
 * Device_Registrations(Registration ID (String), Registration Date (Date), Ecomm Flag (Boolean), Purchase Date (Date), Serial Number (String))
 * Email_Campaign(Audience (String), Campaign Name (String), Version (String), Subject Line (String), Deployment Date (Date))
