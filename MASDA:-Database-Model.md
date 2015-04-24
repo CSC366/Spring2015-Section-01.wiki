@@ -6,6 +6,8 @@
 ## Entity Sets (Primary keys in italics and bold)
 Customer Account(**_Customer Id_** [String], Permission [String], Reg Date [DATE], Customer Tier [String], Number Registrations [Int])
 
+Registrations(**_Reg ID_** [String],Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
+
 Stores(**_Store Name_** [String], Store State [String], Store City [String], Ecomm Flag [Int])
 
 Model(**_Device Model_** [String], Device Name [String], Device Type [String], Carrier [String])
@@ -19,8 +21,6 @@ Link(**Link Name** [String], **_URL_** [String])
 ## Weak Entity Sets
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
-
-Registration(Red ID [String],Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
 
 Devices(Serial Number [String])
 
