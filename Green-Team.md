@@ -74,9 +74,9 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 **Events**
 * EventDate
-* LinkName
-* LinkURL
-* EventTypeId
+* **LinkName**
+* **LinkURL**
+* **EventTypeId**
 * PK_Events is the constraint for primary (EventDate, LinkName, LinkURL)
 * EventTypeId is a foreign key referencing table EventTypes
   * PK_EventType is the constraint for foreign key EventTypeId
@@ -88,19 +88,19 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * LinkURL
 
 **EventTypes**
-* EventTypeId
+* **EventTypeId**
 * EventTypeName
-* PK_EventTypes is the constraint for primary key EventTypes
+* PK_EventTypes is the constraint for primary key EventTypeId
 
 **DeviceModels**
-* DeviceModel
+* **DeviceModel**
 * DeviceName
 * DeviceType
 * Carrier
 * PK_DeviceModel is the constraint for primary key DeviceModel
 
 **Devices**
-* SerialNumber
+* **SerialNumber**
 * DeviceModel
 * PK_SerialNumber is the constraint for primary key SerialNumber
 * DeviceModel is a foreign key referencing DeviceModels
@@ -112,7 +112,7 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * PurchaseStoreCity
 * PurchaseStoreState
 * ECommFlag
-* CustomerID
+* **CustomerID**
 * SerialNumber
 * Constraint PK_CustomerID is the constraint for primary key CustomerID
 * CustomerID is a foreign key referencing Customers
@@ -122,7 +122,7 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 **Registrations**
 * RegistrationDate
-* RegistrationID
+* **RegistrationID**
 * RegistrationSourceID
 * RegistrationSourceName
 * DeviceModel
