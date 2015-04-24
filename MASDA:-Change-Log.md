@@ -1,10 +1,9 @@
 Version 1.0.0  
-- Assigned types such as int and string to database attributes  
-- Attribute Link Name changed to unique attribute  
+- Assigned attribute types such as int and string to database attributes  
+- Changed attribute Link Name of entity set Link to a unique attribute  
 *Updated March 15, 2015  
   
 Version 1.0.1  
-- Assigned types such as int and string to database attributes  
 - Assigned relationship set names  
 - Added constraint from entity set Emails to entity set Campaign  
 - Changed entity set Registration from a weak entity set to a strong entity set  
