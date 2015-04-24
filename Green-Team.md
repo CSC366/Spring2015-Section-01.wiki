@@ -44,7 +44,7 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 ## Logical Database Design
 
 **Customers**
-* CustomerID PRIMARY KEY
+* **CustomerID**
 * RegSourceID
 * RegSourceName
 * ZIP
@@ -56,17 +56,17 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * CustomerTier
 
 **EmailCampaigns**
-* CampaignName
+* **CampaignName**
 * PK_EmailCampaignID is the constraint for primary key CampaignName
 
 **EmailMessages**
-* Audience
-* Version
-* SubjectLine
+* **Audience**
+* **Version**
+* **SubjectLine**
 * PK_EmailMessageID is the constraint for primary key (Audience, Version, SubjectLine)
 
 **EmailAddresses**
-* EmailID
+* **EmailID**
 * EmailDomain
 * PK_EmailID is the constraint for primary key EmailID
 * EmailID is a foreign key referencing table Customers
