@@ -9,12 +9,30 @@
 
 ## Links
 * [Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design)
-  * [E-R Diagram](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design#e-r-diagram)
-  * [Functional Dependencies](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Database-Design#functional-dependencies)
+* [Functional Dependencies](#functional-dependencies)
 * Logical Database Design
   * DB-setup.sql
   * DB-cleanup.sql
 * [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
+
+## Functional Dependencies
+
+### Account Registration
+* (Customer ID) → (Registration Source ID, Registration Source Name, ZIP, State, Gender, Income Level, Permission, Language, Registration Date, Customer Tier)
+* (Email ID) → (Customer ID, Email Domain)
+* (Registration Source ID) → (Registration Source Name)
+
+### Device Registration
+* (Registration ID) → (Customer ID, Registration Source ID, Registration Source Name, Device Model, Serial Number, Purchase Date, Purchase Store Name, Purchase State, Purchase City, Ecomm Flag, Registration Date)
+* (Customer ID) → (Number of Registrations)
+* (Registration Source ID) → (Registration Source Name)
+* (Serial Number) → (Device Model)
+
+### Email Event
+* (Event Type ID) → (Event Type Name)
+
+### Device Data
+* (Device Model) → (Device Name, Device Type, Carrier)
 
 ## Change Log
 
