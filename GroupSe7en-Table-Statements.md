@@ -32,21 +32,33 @@ CREATE TABLE Customers (
 );
 
 CREATE TABLE Emails (
-
+   Id INT PRIMARY KEY,
+   Domain VARCHAR(20)
 );
 
 CREATE TABLE Registrations (
-
+   Id INT PRIMARY KEY,
+   PurchaseDate DATE,
+   PurchaseStore VARCHAR(50),
+   PurchaseState CHAR(2),
+   PurchaseCity VARCHAR(30),
+   Ecomm BOOLEAN,
+   Serial INT
 );
 
 CREATE TABLE Campaigns (
-
+   Name VARCHAR(50) PRIMARY KEY,
+   Audience VARCHAR(25)
 );
 
 CREATE TABLE Messages (
-
+   DeployId INT PRIMARY KEY,
+   DeployDate DATETIME,
+   Subject VARCHAR(50),
+   Version VARCHAR(25)
 );
 
 CREATE TABLE Events (
-
+   TypeId PRIMARY KEY,
+   TypeName VARCHAR(20)
 );
