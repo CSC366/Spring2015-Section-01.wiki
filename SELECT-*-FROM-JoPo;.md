@@ -102,28 +102,39 @@
 | device_type | String | Phone, Tablet, etc.
 ## Relationship Sets
 
-1. Belongs (Device, DeviceModel) 
-   * many to one
-   * Device Participates in Device Model
-2. Sells (Store, Device) 
-  * one to many
-  * Device participates in Store
-3. Completes (Customer, Registration) 
-  * one to one
-  * Customer participates in Registration
-4. Registers (Customer, Device) 
-  * many to many
-  * Device participates in Customer
-5. Receives (Customer, EmailMessage) 
-  * many to many
-6. Subscribes (EmailMessage, Campaign) 
-  * many to many
-  * EmailMessage participates in Campaign
-7. Has (EmailMessage, EmailEvent) 
-  * one to many
-8. Is (Campaign, Deployment) 
-  * one to many
-  * Deployment participates in Campaign
+* Contains(DeviceRegistration, DeviceModel)
+  * many-to-one
+* DeviceRegistration participates in DeviceModel
+* BoughtAt(DeviceRegistration, PurchaseInfo)
+  * one-to-one
+* DeviceRegistration participates in PurchaseInfo
+* OptionallyHas(DeviceRegistration, DeviceInfo)
+  * one-to-one
+* RegistersDeviceTo(DeviceRegistration, RegistrationLocation)
+  * one-to-one
+* DeviceRegistration participates in RegistrationLocation
+* IsRegisteredVia(CustomerAccount, DeviceRegistration)
+  * many-to-many
+* DeviceRegistration participates in CustomerAccount
+* RegistersAccountTo(CustomerAccount, RegistrationLocation)
+  * one-to-one
+* CustomerAccount participates in RegistrationLocation
+* Possesses(CustomerAccount, CustomerEmail)
+  * one-to-many
+* IsSentTo(Campaign, Audience)
+  * one-to-many
+* Campaign participates in CustomerEmail
+* Occurs(Event, IsSentTo(CustomerEmail, Campaign))
+  * many-to-one
+* Is(Event, EventType)
+  * one-to-one
+* Event participates in EventType
+* ConsistsOf(Campaign, Deployments)
+  * one-to-many
+* Deployments participates in Campaign
+* LinksTo(Campaign, Link)
+  * one-to-many
+
 
 ## Functional Dependencies
 
