@@ -8,7 +8,7 @@
 * Tim Mendez
 
 ## Links
-* [Database Design](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/GreenTeam_DatabaseRedesign.pdf)
+* [Database Design (PDF)](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/GreenTeam_DatabaseRedesign.pdf)
 * [Functional Dependencies](#functional-dependencies)
 * Logical Database Design
   * DB-setup.sql
