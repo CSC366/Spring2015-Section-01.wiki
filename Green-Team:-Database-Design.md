@@ -33,19 +33,25 @@
 Type | Attribute
 --- | ---
 String | **CampaignName**
-String | **Audience**
-String | **Version**
-String | **SubjectLine**
 
 ### EmailMessages
 _Weak Entity Set_
+String | **Audience** (pseudo ID)
+String | **Version** (pseudo ID)
+String | **SubjectLine** (pseudo ID)
 
 ### Events
+_Weak Entity Set_
 Type | Attribute
 --- | ---
-Datetime | **EventDate**
-String | **LinkName**
-String | **LinkURL**
+Timestamp | **EventDate** (pseudo ID)
+
+### Links
+_Weak Entity Set_
+Type | Attribute
+--- | ---
+String | **LinkName** (pseudo ID)
+String | **LinkURL** (pseudo ID)
 
 ### EventTypes
 Type | Attribute
@@ -98,25 +104,33 @@ String | RegistrationSourceName
 ### BelongsTo (EmailMessage, EmailCampaign)
 _Many-to-one relationship_  
 _Identifying relationship for EmailMessage_
+_Required for EmailMessage_
 
 ### SentTo (EmailMessage, EmailAddress)
 _Many-to-one relationship_  
 _Identifying relationship for EmailMessage_
-
+_Required for EmailMessage_
 Type | Attribute
 --- | ---
 Int | **DeploymentId**
-Date | DeploymentDate
+Timestamp | DeploymentDate
+
+### HasLink (EmailMessage, Link)
+_Many-to-one relationship_
+_Identifying relationship for Link_
+_Required for Link_
 
 ### IsTypeOf (Event, EventType)
 _Many-to-one relationship_
+_Identifying relationship for Event_
+_Required for Event_
 
-### HasA (Customer, EmailAddress)
+### HasEmail (Customer, EmailAddress)
 _One-to-many relationship_
+_Required for EmailAddress_
 
 ### Purchases (Customer, Devices)
 _Many-to-many relationship_
-
 Type | Attribute
 --- | ---
 Date | PurchaseDate
@@ -127,14 +141,21 @@ Boolean | EcommFlag
 
 ### Makes (Customer, Registration)
 _One-to-many relationship_
+_Required for Registration_
 
-### Contains (Registration, Device)
+### HasDeviceModel (Registration, DeviceModel)
+_Many-to-one relationship_
+_Required for Registration_
+
+### HasDevice (Registration, Device)
 _Many-to-one relationship_
 
 ### IsKindOf (Device, DeviceModel)
 _Many-to-one relationship_
+_Required for Device_
 
 ## Aggregates
 
 ###Creates (SentTo, Event)
 _Many-to-many relationship_
+_Identifying relationship for Event_
