@@ -128,7 +128,8 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 ## SQL DDL commands
 * CREATE TABLE Customers (
-  * CustomerID INT PRIMARY KEY,
+
+CustomerID INT PRIMARY KEY,
   * RegSourceID INT,
   * RegSourceName VARCHAR(64),
   * ZIP INT,
