@@ -6,7 +6,7 @@
 
 ## E-R Diagram
 
-![](http://i.imgur.com/RYNKFML.jpg)
+![](http://i.imgur.com/Q0tPsjZ.jpg)
 
 ## Entity Sets
 
