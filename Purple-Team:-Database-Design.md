@@ -4,4 +4,7 @@
 
 [Functional Dependencies](https://docs.google.com/document/d/1uxLf8cx0815i65gBmi_6mPMfub0gDbhOqfLlcj-NAOI/edit?usp=sharing)
 
+[Logical Database Design]
+(https://docs.google.com/spreadsheets/d/1jBxCGkCLaf_r7a-X7MFpXIgoH_PGHryC727yijhliRI/edit?usp=sharing)
+
 [DDL Commands for Database](https://docs.google.com/document/d/11jY3GwfDTceVAOMdgXtnv3alsurwc6I4I0WYh3K1L9I/edit?usp=sharing)
