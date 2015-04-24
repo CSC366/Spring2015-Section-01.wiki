@@ -126,6 +126,7 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * EmailDomain attribute moved to EmailId from Customer
 * Added CustomerKey to Customer table for better scalability.
 
+### Functional Dependencies (Lab 3)
 
 ## Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
