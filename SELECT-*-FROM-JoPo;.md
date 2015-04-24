@@ -165,7 +165,7 @@
    * Device Name, Carrier → Device Model, Device Type
 
 ## Entity Relationship Model
-![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7740741/L.png)
+![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7885189/L.png)
 
 ## Change Log
 * Added functional dependencies 
