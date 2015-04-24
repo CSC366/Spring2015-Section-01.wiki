@@ -12,6 +12,7 @@
 * Email_Campaign(Audience (String), Campaign Name (String), Version (String), Subject Line (String), Deployment Date (Date))
 * Email_Event_Type(Event Type ID (String), Event Type Name (String))
 * Email_Link(URL (String), Link Name (String))
+* Carrier_Table(Carrier(String))
 
 ## Relationships
 * Cust_Reg_via(Customers, Registration_Sources)
@@ -26,6 +27,9 @@
 * Registered_Device(Device_Registrations, Device_Models)
     * One-to-many
     * Optional
+* Carrier_Table_via(Carrier_Table, Device_Models)
+    * One-to-many
+    * Required
 * Device_Reg_via(Device_Registrations, Registration_Sources)
     * One-to-many
     * Required
