@@ -25,7 +25,7 @@
 
 ## E-R Diagram
 
-![](http://i.imgur.com/zxBMVGH.jpg)
+![](http://i.imgur.com/RYNKFML.jpg)
 
 ## Entity Sets
 
