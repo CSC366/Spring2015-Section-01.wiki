@@ -1,1 +1,0 @@
-[Link To Database Redesign PDF](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/GreenTeam_DatabaseRedesign.pdf)
