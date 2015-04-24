@@ -1,7 +1,7 @@
 Version 1.0.0  
 - Assigned attribute types such as int and string to database attributes  
 - Changed attribute Link Name of entity set Link to a unique attribute  
-*Updated March 15, 2015  
+*Updated April 15, 2015  
   
 Version 1.0.1  
 - Assigned relationship set names  
@@ -11,10 +11,15 @@ Version 1.0.1
 - Added constraint from entity set Registration to entity set Model  
 - Changed entity set Stores from a strong entity set to a weak entity set
 - Created Functional Dependencies Table  
-*Updated March 17, 2015  
+*Updated April 17, 2015  
   
 Version 1.0.2  
 - Edited Functional Dependencies Table  
 - Split entity set Events to Events and Event Type ID  
 - Split entity set Model to Model and Carrier  
-*Updated March 20, 2015  
+*Updated April 20, 2015  
+  
+Version 1.0.3  
+- Assigned relationship set names for (Events, Event Type ID) and (Model, Carrier)  
+
+*Updated April 24, 2015  
