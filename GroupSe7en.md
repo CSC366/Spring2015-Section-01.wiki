@@ -28,16 +28,15 @@
 
   Type        | Attribute 
   ----------- | --------- 
-  VARCHAR[30] | CustomerID(Primary Key)  
-  XXXXX | (EmailID)removed  
+  INT | CustomerKey(Primary Key)
+  VARCHAR[30] | CustomerID   
   INT | ZIP  
   CHAR[2] | State  
   CHAR[1] | Gender  
   VARCHAR[25] | Income Level  
   VARCHAR[6] | Permission  
   VARCHAR[20] | Language  
-  DATE | Registration Date  
-  XXXXX | Email Domain (moved to EmailID)  
+  DATE | Registration Date   
   VARCHAR[25] | Customer Tier  
   INT | Number of Registrations  
 * __Registration Sources:__  
@@ -118,13 +117,14 @@
 * __PointTo(Links, URLs)(Many-to-One)(Weak set identifier):__  
 
 ### Change Log (Lab 3)
-There are the following differences between the Lab 2 and Lab 3 ER Models:
+There are the following differences between the Lab 2 and Lab 3 submissions:
 * ‘Come from’ relationship added between Registrations and RegistrationSources entities
 * Arrow direction from Customers to EmailIds switched; many EmailIds can be registered by a customer
 * Arrow added from EmailMessages to EmaildIds; many email messages can be associated with one Id
 * Arrow added from Events to EmailMessages; many events can be triggered from 1 email message
 * EmailID attribute removed from Customer and put into EmailIds entity.
 * EmailDomain attribute moved to EmailId from Customer
+* Added CustomerKey to Customer table for better scalability.
 
 
 ## Linked Pages
