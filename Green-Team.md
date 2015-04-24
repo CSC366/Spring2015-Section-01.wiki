@@ -57,28 +57,31 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 **EmailCampaigns**
 * CampaignName
-* CONSTRAINT PK_EmailCampaignID PRIMARY KEY (CampaignName)
+* PK_EmailCampaignID is the constraint for primary key CampaignName
 
 **EmailMessages**
 * Audience
 * Version
 * SubjectLine
-* CONSTRAINT PK_EmailMessageID PRIMARY KEY (Audience, Version, SubjectLine)
+* PK_EmailMessageID is the constraint for primary key (Audience, Version, SubjectLine)
 
 **EmailAddresses**
 * EmailID
 * EmailDomain
-* CONSTRAINT PK_EmailID PRIMARY KEY (EmailID)
-* CONSTRAINT FK_EmailID FOREIGN KEY (EmailID) REFERENCES Customers(EmailID)
+* PK_EmailID is the constraint for primary key EmailID
+* EmailID is a foreign key referencing table Customers
+  * FK_EmailID is the constraint for foreign key EmailID
 
 **Events**
 * EventDate
 * LinkName
 * LinkURL
 * EventTypeId
-* CONSTRAINT PK_Events PRIMARY KEY (EventDate, LinkName, LinkURL)
-* CONSTRAINT PK_EventType FOREIGN KEY (EventTypeId) REFERENCES EventTypes(EventTypeId)
-* CONSTRAINT FK_Links FOREIGN KEY (LinkName, LinkURL) REFERENCES Links(LinkName, LinkURL)
+* PK_Events is the constraint for primary (EventDate, LinkName, LinkURL)
+* EventTypeId is a foreign key referencing table EventTypes
+  * PK_EventType is the constraint for foreign key EventTypeId
+* (LinkName, LinkURL) is a foreign key referencing table Links
+  * FK_Links is the constraint for foreign key (LinkName, LinkURL)
 
 **Links**
 * LinkName
@@ -87,20 +90,21 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 **EventTypes**
 * EventTypeId
 * EventTypeName
-* CONSTRAINT PK_EventTypes PRIMARY KEY (EventTypes)
+* PK_EventTypes is the constraint for primary key EventTypes
 
 **DeviceModels**
 * DeviceModel
 * DeviceName
 * DeviceType
 * Carrier
-* CONSTRAINT PK_DeviceModel PRIMARY KEY (DeviceModel)
+* PK_DeviceModel is the constraint for primary key DeviceModel
 
 **Devices**
 * SerialNumber
 * DeviceModel
-* CONSTRAINT PK_SerialNumber PRIMARY KEY (SerialNumber)
-* CONSTRAINT FK_DeviceModel FOREIGN KEY (DeviceModel) REFERENCES DeviceModels(DeviceModel)
+* PK_SerialNumber is the constraint for primary key SerialNumber
+* DeviceModel is a foreign key referencing DeviceModels
+  * FK_DeviceModel is the constraint for foreign key DeviceModels
 
 **Purchases**
 * PurchaseDate
@@ -110,9 +114,11 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * ECommFlag
 * CustomerID
 * SerialNumber
-* CONSTRAINT PK_CustomerID PRIMARY KEY (CustomerID)
-* CONSTRAINT FK_CustomerID FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID)
-* CONSTRAINT FK_SerialNumber FOREIGN KEY (SerialNumber) REFERENCES Devices(SerialNumber)
+* Constraint PK_CustomerID is the constraint for primary key CustomerID
+* CustomerID is a foreign key referencing Customers
+  * FK_CustomerID is the constraint for foreign key CustomerID
+* SerialNumber is a foreign key referencing Devices
+  * FK_SerialNumber is the constraint for foreign key SerialNumber
 
 **Registrations**
 * RegistrationDate
@@ -122,9 +128,11 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * DeviceModel
 * CustomerID
 * SerialNumber
-* CONSTRAINT PK_Registrations PRIMARY KEY (RegistrationID)
-* CONSTRAINT FK_CustomerID FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID)
-* CONSTRAINT FK_SerialNumber FOREIGN KEY (SerialNumber) REFERENCES Devices(SerialNumber)
+* PK_Registrations is the constraint for primary key RegistrationID
+* CustomerID is a foreign key referencing Customers
+  * FK_CustomerID is the constraint for foreign key CustomerID
+* SerialNumber is a foreign key referencing Devices
+  * FK_SerialNumber is the constraint for foreign key SerialNumber
 
 ## SQL DDL commands
 * CREATE TABLE Customers (
