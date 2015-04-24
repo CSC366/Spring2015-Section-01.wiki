@@ -20,7 +20,7 @@ Link(**Link Name** [String], **_URL_** [String])
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
-Registration(Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
+Registration(Red ID [String],Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
 
 Devices(Serial Number [String])
 
