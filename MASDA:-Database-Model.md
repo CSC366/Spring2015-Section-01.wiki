@@ -1,7 +1,7 @@
 
 ***
 # Database Model  
-![](http://puu.sh/hprMP/b587c859fc.png)
+![](http://puu.sh/hpsca/b5ea0a5ea8.png)
 
 ## Entity Sets (Primary keys in italics and bold)
 Customer Account(**_Customer Id_** [String], Permission [String], Reg Date [DATE], Customer Tier [String], Number Registrations [Int])
