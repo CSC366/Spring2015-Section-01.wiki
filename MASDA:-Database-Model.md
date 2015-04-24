@@ -1,7 +1,7 @@
 
 ***
 # Database Model  
-![](http://puu.sh/hpsca/b5ea0a5ea8.png)
+![](http://puu.sh/hpGmH/eef3313bcb.png)
 
 ## Entity Sets (Primary keys in italics and bold)
 Customer Account(**_Customer Id_** [String], Permission [String], Reg Date [DATE], Customer Tier [String], Number Registrations [Int])
@@ -37,7 +37,7 @@ Creates: One-to-One, Weak, none
 
 Makes: Many-to-Many, Weak, none
 
-Bought at: Many-to-One, Strong, Purchase Date
+Bought at: One-to-One, Strong, Purchase Date
 
 Register: Many-to-One, Weak, none
 
