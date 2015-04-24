@@ -1,4 +1,5 @@
 **Entity Sets Added:**
+
    ZIPCodes
 
    URLs
@@ -9,6 +10,7 @@
 
 
 **Relationship Sets Added**
+
    Triggered By (EmailEvents -> Emails)
 
    May Refer To (EmailEvents -> URLs)
