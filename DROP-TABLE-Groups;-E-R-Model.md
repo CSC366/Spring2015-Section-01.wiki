@@ -1,6 +1,6 @@
 # DROP TABLE Groups; E-R Model
 
-![DROP TABLE Groups; E-R Model](http://i.imgur.com/E2Kl3Cn.png)
+![DROP TABLE Groups; E-R Model](http://imgur.com/1nBdpdb)
 
 ## Entities
 * Registration_Sources(Registration Source ID (String), Registration Source Name (String))
