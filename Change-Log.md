@@ -9,7 +9,7 @@
    Emails
 
 
-**Relationship Sets Added**
+**Relationship Sets Added:**
 
    Triggered By (EmailEvents -> Emails)
 
