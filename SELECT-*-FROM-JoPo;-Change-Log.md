@@ -1,6 +1,6 @@
-**Change Log** (Lab2 -- April 13, 2015)
+**Change Log**
 
-**Version 1.1**
+**Version 1.1** (Lab2 -- April 13, 2015)
 * Created entity sets based on initial interpretation of the data schema
 * Determined relationship sets and their participation and multiplicity constraints
 
