@@ -117,7 +117,7 @@
 
 * __PointTo(Links, URLs)(Many-to-One)(Weak set identifier):__  
 
-# Change Log (Lab 3)
+### Change Log (Lab 3)
 There are the following differences between the Lab 2 and Lab 3 ER Models:
 * ‘Come from’ relationship added between Registrations and RegistrationSources entities
 * Arrow direction from Customers to EmailIds switched; many EmailIds can be registered by a customer
