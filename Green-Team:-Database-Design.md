@@ -36,18 +36,23 @@ String | **CampaignName**
 
 ### EmailMessages
 _Weak Entity Set_
+
+Type | Attribute
+--- | ---
 String | **Audience** (pseudo ID)
 String | **Version** (pseudo ID)
 String | **SubjectLine** (pseudo ID)
 
 ### Events
 _Weak Entity Set_
+
 Type | Attribute
 --- | ---
 Timestamp | **EventDate** (pseudo ID)
 
 ### Links
 _Weak Entity Set_
+
 Type | Attribute
 --- | ---
 String | **LinkName** (pseudo ID)
@@ -110,6 +115,7 @@ _Required for EmailMessage_
 _Many-to-one relationship_  
 _Identifying relationship for EmailMessage_
 _Required for EmailMessage_
+
 Type | Attribute
 --- | ---
 Int | **DeploymentId**
@@ -131,6 +137,7 @@ _Required for EmailAddress_
 
 ### Purchases (Customer, Devices)
 _Many-to-many relationship_
+
 Type | Attribute
 --- | ---
 Date | PurchaseDate
