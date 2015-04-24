@@ -21,75 +21,75 @@
   Type        | Attribute 
   ----------- | --------- 
   INT | Model(Primary Key)   
-  VARCHAR[50] | Name   
-  VARCHAR[6] | Type   
-  VARCHAR[20] | Carrier   
+  VARCHAR(50) | Name   
+  VARCHAR(6) | Type   
+  VARCHAR(20) | Carrier   
 * __Customer:__  
 
   Type        | Attribute 
   ----------- | --------- 
   INT | CustomerKey(Primary Key)
-  VARCHAR[30] | CustomerID   
+  VARCHAR(30) | CustomerID   
   INT | ZIP  
-  CHAR[2] | State  
-  CHAR[1] | Gender  
-  VARCHAR[25] | Income Level  
-  VARCHAR[6] | Permission  
-  VARCHAR[20] | Language  
+  CHAR(2) | State  
+  CHAR(1) | Gender  
+  VARCHAR(25) | Income Level  
+  VARCHAR(6) | Permission  
+  VARCHAR(20) | Language  
   DATE | Registration Date   
-  VARCHAR[25] | Customer Tier  
+  VARCHAR(25) | Customer Tier  
   INT | Number of Registrations  
 * __Registration Sources:__  
   
   Type        | Attribute
   ----------- | ---------
   INT | Registration Source ID(Primary Key)  
-  VARCHAR[20] | Registration Source Name  
+  VARCHAR(20) | Registration Source Name  
 * __Email ID's:__  
 
   Type        | Attribute
   ----------- | ---------
   INT | EmailID(Primary Key) 
-  VARCHAR[20] | Email Domain
+  VARCHAR(20) | Email Domain
 * __Campaigns:__  
 
   Type        | Attribute
   ----------- | ---------
-  VARCHAR[50] | Campaign Name(Primary Key)  
-  VARCHAR[25] | Audience  
+  VARCHAR(50) | Campaign Name(Primary Key)  
+  VARCHAR(25) | Audience  
 * __EmailMessages:__  
 
   Type        | Attribute
   ----------- | ---------
   INT | Deployment ID(Primary Key)  
   DATETIME | Deployment Date  
-  VARCHAR[50] | Subject Line  
-  VARCHAR[25] | Version  
+  VARCHAR(50) | Subject Line  
+  VARCHAR(25) | Version  
 * __Events:__  
 
   Type        | Attribute
   ----------- | ---------
   INT | Event Type ID(Primary Key)  
-  VARCHAR[20] | Event Type Name  
+  VARCHAR(20) | Event Type Name  
 * __Links:(Weak)__  
 
   Type        | Attribute
   ----------- | ---------
-  VARCHAR[25] | Link Name(Pseudo-Id)  
+  VARCHAR(25) | Link Name(Pseudo-Id)  
 * __URL's:__  
 
   Type        | Attribute
   ----------- | ---------
-  VARCHAR[255] | URL(Primary Key)  
+  VARCHAR(255) | URL(Primary Key)  
 * __Device Registrations__  
 
   Type        | Attribute
   ----------- | ---------
   INT | Registration ID(Primary Key)  
   DATE | Purchase Date  
-  VARCHAR[50] | Purchase Store Name  
-  CHAR[2] | Purchase Store State  
-  VARCHAR[30] | Purchase Store City  
+  VARCHAR(50) | Purchase Store Name  
+  CHAR(2) | Purchase Store State  
+  VARCHAR(30) | Purchase Store City  
   BOOLEAN | Ecomm Flag  
   INT | Serial Number  
 
