@@ -1,8 +1,8 @@
 ### Setup 
 
 CREATE TABLE RegSources (  
-   Id INT PRIMARY KEY,  
-   Name VARCHAR(20)  
+    Id INT PRIMARY KEY,  
+    Name VARCHAR(20)  
 );
 
 CREATE TABLE URLs (  
