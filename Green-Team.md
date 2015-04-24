@@ -68,5 +68,60 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 **EmailAddresses**
 * EmailID
 * EmailDomain
-* CONSTRAINT PK_EmailID PRIMARY KEY (EmailID),
+* CONSTRAINT PK_EmailID PRIMARY KEY (EmailID)
 * CONSTRAINT FK_EmailID FOREIGN KEY (EmailID) REFERENCES Customers(EmailID)
+
+**Events**
+* EventDate
+* LinkName
+* LinkURL
+* EventTypeId
+* CONSTRAINT PK_Events PRIMARY KEY (EventDate, LinkName, LinkURL)
+* CONSTRAINT PK_EventType FOREIGN KEY (EventTypeId) REFERENCES EventTypes(EventTypeId)
+* CONSTRAINT FK_Links FOREIGN KEY (LinkName, LinkURL) REFERENCES Links(LinkName, LinkURL)
+
+**Links**
+* LinkName
+* LinkURL
+
+**EventTypes**
+* EventTypeId
+* EventTypeName
+* CONSTRAINT PK_EventTypes PRIMARY KEY (EventTypes)
+
+**DeviceModels**
+* DeviceModel
+* DeviceName
+* DeviceType
+* Carrier
+* CONSTRAINT PK_DeviceModel PRIMARY KEY (DeviceModel)
+
+**Devices**
+* SerialNumber
+* DeviceModel
+* CONSTRAINT PK_SerialNumber PRIMARY KEY (SerialNumber)
+* CONSTRAINT FK_DeviceModel FOREIGN KEY (DeviceModel) REFERENCES DeviceModels(DeviceModel)
+
+**Purchases**
+* PurchaseDate
+* PurchaseStoreName
+* PurchaseStoreCity
+* PurchaseStoreState
+* ECommFlag
+* CustomerID
+* SerialNumber
+* CONSTRAINT PK_CustomerID PRIMARY KEY (CustomerID)
+* CONSTRAINT FK_CustomerID FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID)
+* CONSTRAINT FK_SerialNumber FOREIGN KEY (SerialNumber) REFERENCES Devices(SerialNumber)
+
+**Registrations**
+* RegistrationDate
+* RegistrationID
+* RegistrationSourceID
+* RegistrationSourceName
+* DeviceModel
+* CustomerID
+* SerialNumber
+* CONSTRAINT PK_Registrations PRIMARY KEY (RegistrationID)
+* CONSTRAINT FK_CustomerID FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID)
+* CONSTRAINT FK_SerialNumber FOREIGN KEY (SerialNumber) REFERENCES Devices(SerialNumber)
