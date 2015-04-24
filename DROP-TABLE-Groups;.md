@@ -13,5 +13,7 @@
 
 ## [Change Log](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-Change-Log)
 
+## [Logic Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-Logic-Database-Design)
+
 
 ![](http://imgs.xkcd.com/comics/exploits_of_a_mom.png)
