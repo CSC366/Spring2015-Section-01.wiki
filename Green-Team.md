@@ -15,6 +15,18 @@
   * DB-cleanup.sql
 * [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
 
+## Change Log
+
+**04/24/15**
+* Moved Audience, Version, and SubjectLine from EmailCampaigns to EmailMessages
+* Changed Events to weak entity set
+* Added Links weak entity set
+* Added HasLink relationship set
+* Changed HasA to HasEmail
+* Added HasDeviceModel relationship set
+* Changed Contains to HasDevice
+* Added participation requirements to description of relationship sets
+
 ## Functional Dependencies
 
 ### Account Registration
@@ -33,15 +45,3 @@
 
 ### Device Data
 * (Device Model) → (Device Name, Device Type, Carrier)
-
-## Change Log
-
-**04/24/15**
-* Moved Audience, Version, and SubjectLine from EmailCampaigns to EmailMessages
-* Changed Events to weak entity set
-* Added Links weak entity set
-* Added HasLink relationship set
-* Changed HasA to HasEmail
-* Added HasDeviceModel relationship set
-* Changed Contains to HasDevice
-* Added participation requirements to description of relationship sets
