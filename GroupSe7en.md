@@ -125,6 +125,7 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * EmailID attribute removed from Customer and put into EmailIds entity.
 * EmailDomain attribute moved to EmailId from Customer
 * Added CustomerKey to Customer table for better scalability.
+* Changed name of relationship between Events and Links to get rid of duplicate entries.
 
 ### Functional Dependencies (Lab 3)
 
