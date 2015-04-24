@@ -18,7 +18,7 @@ Campaign(**_Audience_** [String], **_Campaign Name_** [String])
 
 Link(**Link Name** [String], **_URL_** [String])
 
-## Weak Entity Sets
+## Weak Entity Sets (Discriminators in bold)
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
