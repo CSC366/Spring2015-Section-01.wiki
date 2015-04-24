@@ -29,19 +29,19 @@
 
 ## Functional Dependencies
 
-### Account Registration
+**Account Registration**
 * (Customer ID) → (Registration Source ID, Registration Source Name, ZIP, State, Gender, Income Level, Permission, Language, Registration Date, Customer Tier)
 * (Email ID) → (Customer ID, Email Domain)
 * (Registration Source ID) → (Registration Source Name)
 
-### Device Registration
+**Registration**
 * (Registration ID) → (Customer ID, Registration Source ID, Registration Source Name, Device Model, Serial Number, Purchase Date, Purchase Store Name, Purchase State, Purchase City, Ecomm Flag, Registration Date)
 * (Customer ID) → (Number of Registrations)
 * (Registration Source ID) → (Registration Source Name)
 * (Serial Number) → (Device Model)
 
-### Email Event
+**Event**
 * (Event Type ID) → (Event Type Name)
 
-### Device Data
+**Device Data**
 * (Device Model) → (Device Name, Device Type, Carrier)
