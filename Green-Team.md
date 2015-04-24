@@ -128,14 +128,14 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 ## SQL DDL commands
 * CREATE TABLE Customers (
-CustomerID INT PRIMARY KEY,
-RegSourceID INT,
-RegSourceName VARCHAR(64),
-ZIP INT,
-State CHAR(2),
-Gender CHAR(1),
-IncomeLevel INT,
-Permission BOOLEAN,
-Language VARCHAR(64),
-CustomerTier VARCHAR(64)
-);
+  * CustomerID INT PRIMARY KEY,
+  * RegSourceID INT,
+  * RegSourceName VARCHAR(64),
+  * ZIP INT,
+  * State CHAR(2),
+  * Gender CHAR(1),
+  * IncomeLevel INT,
+  * Permission BOOLEAN,
+  * Language VARCHAR(64),
+  * CustomerTier VARCHAR(64)
+  * );
