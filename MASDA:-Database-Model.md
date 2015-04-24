@@ -29,31 +29,31 @@ Emails(Version [Int], Subject Line [String], Deployment Date [Date], Deployment 
 Event(Event Type Id [String], Event Type Name [String], Event Date [DATETIME])
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
-create: One-to-One, Weak, none
+Creates: One-to-One, Weak, none
 
-make: Many-to-Many, Weak, none
+Makes: Many-to-Many, Weak, none
 
 Bought at: Many-to-One, Strong, Purchase Date
 
-register: Many-to-One, Weak, none
+Register: Many-to-One, Weak, none
 
-is a: Many-to-One, Strong, none
+Is a: Many-to-One, Strong, none
 
-of a: Many-to-One, Strong, none
+Of a: Many-to-One, Strong, none
 
-uses: Many-to-One, Strong, none
+Uses: Many-to-One, Strong, none
 
-link to: One-to-Many, Strong, none
+Links to: One-to-Many, Strong, none
 
-receive: One-to-Many, Weak, none
+Receive: One-to-Many, Weak, none
 
 Participate in: Many-to-One, Strong, none
 
-generate: One-to-Many, Strong, none
+Generate: One-to-Many, Strong, none
 
-one of: One-to-Many, Weak, none
+One of: One-to-Many, Weak, none
 
-contain: Many-to-One, Weak, none
+Contain: Many-to-One, Weak, none
 
 
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
