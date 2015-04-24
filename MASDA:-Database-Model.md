@@ -8,25 +8,29 @@ Customer Account(**_Customer Id_** [String], Permission [String], Reg Date [DATE
 
 Registrations(**_Reg ID_** [String],Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
 
-Stores(**_Store Name_** [String], Store State [String], Store City [String], Ecomm Flag [Int])
+Devices(**_Serial Number_** [String])
 
 Model(**_Device Model_** [String], Device Name [String], Device Type [String], Carrier [String])
 
-Email Address(**_Email Id_** [Int], Email Domain [String])
+Email Addresses(**_Email Id_** [Int], Email Domain [String])
 
-Campaign(**_Audience_** [String], **_Campaign Name_** [String])
+Campaign(**_Campaign Name_** [String], Audience [String])
 
 Link(**Link Name** [String], **_URL_** [String])
+
+Event Type(**_Event Type ID_** [String], Event Type Name)
+
+Carrier(**_Carrier_** [String])
 
 ## Weak Entity Sets (Discriminators in bold)
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
-Devices(Serial Number [String])
+Stores(**Store Name** [String], **Store State** [String], **Store City** [String], **Ecomm Flag** [Int])
 
-Emails(Version [Int], Subject Line [String], Deployment Date [Date], Deployment Id [String])
+Emails(**Version** [Int], **Subject Line** [String], **Deployment Date** [Date], **Deployment Id** [String])
 
-Event(Event Type Id [String], Event Type Name [String], Event Date [DATETIME])
+Events(**Event Date** [DATETIME])
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
 Creates: One-to-One, Weak, none
