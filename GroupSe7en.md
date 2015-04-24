@@ -132,3 +132,4 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 ## Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
 * [QA Notes] (http://pastebin.com/wYjq4pJX)
+* [Table Statements] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Table-Statements)
