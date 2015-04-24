@@ -57,26 +57,26 @@
   Type        | Attribute
   ----------- | ---------
   VARCHAR[50] | Campaign Name(Primary Key)  
-  INT | Audience  
+  VARCHAR[25] | Audience  
 * __EmailMessages:__  
 
   Type        | Attribute
   ----------- | ---------
   INT | Deployment ID(Primary Key)  
-  DATE | Deployment Date  
-  VARCHAR[100] | Subject Line  
-  VARCHAR[50] | Version  
+  DATETIME | Deployment Date  
+  VARCHAR[50] | Subject Line  
+  VARCHAR[25] | Version  
 * __Events:__  
 
   Type        | Attribute
   ----------- | ---------
   INT | Event Type ID(Primary Key)  
-  VARCHAR[50] | Event Type Name  
+  VARCHAR[20] | Event Type Name  
 * __Links:(Weak)__  
 
   Type        | Attribute
   ----------- | ---------
-  VARCHAR[50] | Link Name(Pseudo-Id)  
+  VARCHAR[25] | Link Name(Pseudo-Id)  
 * __URL's:__  
 
   Type        | Attribute
