@@ -7,7 +7,7 @@ __List of relational tables in the database.__
 * Registrations
 * Campaigns
 * Messages
-* Events
+* Events  
 __For each relational table, list of all attributes.__  
 __Identification of primary keys for all tables.__  
 __Identification of any foreign keys (this can be done on separate
