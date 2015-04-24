@@ -117,6 +117,15 @@
 
 * __PointTo(Links, URLs)(Many-to-One)(Weak set identifier):__  
 
+# Change Log (Lab 3)
+There are the following differences between the Lab 2 and Lab 3 ER Models:
+* ‘Come from’ relationship added between Registrations and RegistrationSources entities
+* Arrow direction from Customers to EmailIds switched; many EmailIds can be registered by a customer
+* Arrow added from EmailMessages to EmaildIds; many email messages can be associated with one Id
+* Arrow added from Events to EmailMessages; many events can be triggered from 1 email message
+* EmailID attribute removed from Customer and put into EmailIds entity.
+* EmailDomain attribute moved to EmailId from Customer
+
 
 ## Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
