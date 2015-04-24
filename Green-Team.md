@@ -54,3 +54,19 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * Permission
 * Language
 * CustomerTier
+
+**EmailCampaigns**
+* CampaignName
+* CONSTRAINT PK_EmailCampaignID PRIMARY KEY (CampaignName)
+
+**EmailMessages**
+*Audience
+*Version
+*SubjectLine
+*CONSTRAINT PK_EmailMessageID PRIMARY KEY (Audience, Version, SubjectLine)
+
+**EmailAddresses**
+*EmailID
+*EmailDomain
+*CONSTRAINT PK_EmailID PRIMARY KEY (EmailID),
+*CONSTRAINT FK_EmailID FOREIGN KEY (EmailID) REFERENCES Customers(EmailID)
