@@ -11,83 +11,95 @@
 4. Andrew Wang
 
 ## Entity Sets
-### Customer Entity Set
+
+###CustomerEmail Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **customerID** | int | Unique customer Identifier |
-| emailID | string | Unique Identifier of the customer email address |
+| **email_id** | int | Unique Identifier of the customer email address |
+| customer_id | int | Unique customer Identifier |
+| email_domain | String | Domain of customer email |
+| audience | String | Customer segment
+
+### CustomerAccount Entity Set:
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| **customer_id** | int | Unique customer Identifier |
+| permission | boolean | Optin/optout indicator for marketing communications |
+| language | String | Language of customer | 
+| customer_tier | String | Tier customer has been assigned to by BrandX |
+| gender | char | Gender of customer|
 | zip | int | Zip code of customer |
-| state | string | State of customer |
-| gender | char | Gender of customer |
-| incomeLevel | string | Customer Income |
-| permission | string | Optin/optout indicator for marketing communications |
-| language | string | Language of customer |
-| emailDomain | string | Domain of customer email |
-| customerTier | string | Tier customer has been assigned to by BrandX |
-| regDate | string | The date of registration |
+| state | String| State of customer |
+| income_level | String | Customer Income |
+| num_registrations | int | Number of registrations customer has
 
-### Registration Entity Set
+###RegistrationLocation Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **regSourceID** | int | Identifier of the account registration source |
-| regSourceName | string | Name of the registration source |
+| **registration_source_id** | int | Identifier of the account registration source |
+| source_name | int | Name of the registration source
 
-### Device Entity Set
+###DeviceRegistration Entity Set
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| customerID | int | Unique customer identifier |
-| deviceModel | string | Device model |
-| serialNumber | int | Serial number | 
-| purchaseDate | string | Purchase date |
-| ecommFlag | boolean | Indicator if purchased on ecomm site |
-| numReg | int | Number of registrations customer has |
-| regDate | string | The date of registration |
-| **regID** | int | Unique registration |
+| **registration_id** | int | Unique registration |
+| registration_date | Date | The date of registration|
 
-### Store Entity Set
+###PurchaseInformation Entity Sets
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **storeID** | int | store id |
-| storeName | string | Purchase store name |
-| storeState | string | Purchase store state |
-| storeCity | string | Purchase store city |
+| **purchase_store_name** | String | Purchase store name |
+| **purchase_store_state** | String | Purchase store state |
+| **purchase_store_city** | String | Purchase store city |
+| ecomm_flag | boolean | ecommFlag
 
-### Customer Events Entity Set
+###DeviceInformation Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **customerID** | int | Unique customer identifier |
-| linkName | string | Link Alias, e.g. Hero Module or Contact Customer Service |
-| url | string | Link URL |
+| **serial_number** | String | Serial number |
+| device_model | String | Device model |
+| purchase_date | Date | Purchase date 
 
-### Email Entity Set
+###Event Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **audience** | string | Customer segment |
-| **campaignName** | string | Name of email campaign |
-| subjectLine | string | Email subject line |
-| **version** | int | Creative version |
+| **email_id** | int | Unique identifier of the email ID |
+| **event_type_id** | int | ID for email event types |
+| event_date | Date | When event happened
 
-### Deployment Entity Set
+###EventTypes Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| deployDate | string | When email has been sent |
-| **deployID** | int | Batch ID |
+| **event_type_id** | int | ID for email event types |
+| **event_type_name** | String | Email event type
 
-### Event Entity Set
+###Campaign Entity Set:	
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **eventTypeID** | int | ID for email types |
-| eventTypeName | string | Email Type |
-| **eventDate** | string | When event happened |
+| **campaign_name** | String | Name of email campaign |
+| **version** | String | Creative version |
+| subject_line | String | Email subject line |
+| audience | String | Customer segment
 
-### Device Data Entity Set
+###Deployment Entity Set:		
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **model** | string | Model of Device, relationship with Device Registration Data (#2) |
-| **name** | string | Name of device, such as ‘Constellation 5’ |
-| type | string | Phone, Tablet, etc. |
-| **carrier** | string | AT&T, Version, etc. |
+| **deployment_id** | int | Batch ID |
+| deployment_date | Date | When email has been sent
 
+###Link Entity Set:
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| **link_name** | String | Link Alias, e.g. Hero Module or Contact Customer Service |
+| url | String | Link URL
+
+###DeviceModel Entity Set:
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
+| **device_name** | String | Name of device, such as ‘Constellation 5’ |
+| **carrier** | String | AT&T, Version, etc. |
+| device_model | String | Model of Device |
+| device_type | String | Phone, Tablet, etc.
 ## Relationship Sets
 
 1. Belongs (Device, DeviceModel) 
