@@ -168,7 +168,7 @@
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7885189/L.png)
 
 ## Change Log
-* Added functional dependencies 
+[Change Log](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Change-Log)
 
 ## Questions
 [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Q&A)
