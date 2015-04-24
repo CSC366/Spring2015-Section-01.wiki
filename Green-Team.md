@@ -103,7 +103,7 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * **SerialNumber**
 * DeviceModel
 * PK_SerialNumber is the constraint for primary key SerialNumber
-* DeviceModel is a foreign key referencing DeviceModels
+* DeviceModel is a foreign key referencing table DeviceModels
   * FK_DeviceModel is the constraint for foreign key DeviceModels
 
 **Purchases**
@@ -115,9 +115,9 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * **CustomerID**
 * SerialNumber
 * Constraint PK_CustomerID is the constraint for primary key CustomerID
-* CustomerID is a foreign key referencing Customers
+* CustomerID is a foreign key referencing table Customers
   * FK_CustomerID is the constraint for foreign key CustomerID
-* SerialNumber is a foreign key referencing Devices
+* SerialNumber is a foreign key referencing table Devices
   * FK_SerialNumber is the constraint for foreign key SerialNumber
 
 **Registrations**
@@ -129,9 +129,9 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * CustomerID
 * SerialNumber
 * PK_Registrations is the constraint for primary key RegistrationID
-* CustomerID is a foreign key referencing Customers
+* CustomerID is a foreign key referencing table Customers
   * FK_CustomerID is the constraint for foreign key CustomerID
-* SerialNumber is a foreign key referencing Devices
+* SerialNumber is a foreign key referencing table Devices
   * FK_SerialNumber is the constraint for foreign key SerialNumber
 
 ## SQL DDL commands
