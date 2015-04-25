@@ -25,7 +25,7 @@
   Customers | Attributes | Primary Key
   --------- | :--------: | -------
 || Id | Primary Key
-|| ZIP |
+|| Zip |
 || State |
 || Gender |
 || Income |
@@ -40,7 +40,7 @@
 
   Emails | Attributes | Primary Key
   --------- | :--------: | -------
-|| Id |
+|| Id | Primary Key
 || Customer |
 || Domain |
 
