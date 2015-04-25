@@ -3,7 +3,7 @@
 * List of Tables, Attributes and Primary Keys
 
   Tables | Attributes | Primary Key
-  --------- | -------- | -------
+  --------- | :--------: | -------
   RegSources | | 
   || Id | Primary Key
   || Name |
