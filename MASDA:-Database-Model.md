@@ -26,7 +26,7 @@ Carrier(**_Carrier_** [String])
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
-Stores(**Store Name** [String], **Store State** [String], **Store City** [String], **Ecomm Flag** [Int])
+Stores(Store Name [String], Store State [String], Store City [String], Ecomm Flag [Int])
 
 Emails(**Version** [Int], **Subject Line** [String], **Deployment Date** [Date], **Deployment Id** [String])
 
