@@ -1,6 +1,6 @@
 #Database Description#
 
-*List of Tables, Attributes and Primary Keys
+* List of Tables, Attributes and Primary Keys
 
 Tables | Attributes | Primary Key
 --------- | -------- | -------
