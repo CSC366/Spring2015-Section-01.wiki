@@ -11,4 +11,5 @@
 [Change Log](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA:-Change-Log)  
 [Database Model](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA:-Database-Model)  
 [Functional Dependencies](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA:-Functional-Dependencies)  
+[Logical Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA:-Logical-Database-Design)
 [Questions](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA:-Q&A)  
