@@ -139,7 +139,7 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
   * CustomerID INT PRIMARY KEY,
   * RegSourceID INT,
   * RegSourceName VARCHAR(64),
-  * ZIP INT,
+  * ZIP CHAR(5),
   * State CHAR(2),
   * Gender CHAR(1),
   * IncomeLevel INT,
