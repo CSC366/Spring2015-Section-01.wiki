@@ -4,15 +4,15 @@ __List of relational tables in the database.__
 Tables | Attributes | Primary Key
 x | Id | Primary Key
 x | Name | x
-RegSources | 
-URLs | 
-Devices | 
-Customers | 
-Emails | 
-Registrations | 
-Campaigns | 
-Messages | 
-Events | 
+RegSources | | 
+URLs | | 
+Devices | | 
+Customers | | 
+Emails | | 
+Registrations | | 
+Campaigns | | 
+Messages | | 
+Events | | 
 
 __For each relational table, list of all attributes.__  
 * 
