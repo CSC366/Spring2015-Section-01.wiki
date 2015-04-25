@@ -1,7 +1,7 @@
 __List of relational tables in the database.__  
 
---------- | -------- | -------
 Tables | Attributes | Primary Key
+--------- | -------- | -------
 x | Id | Primary Key
 x | Name | x
 RegSources | | 
