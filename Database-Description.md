@@ -11,12 +11,14 @@
   --------- | :--------: | -------
 || URL | Primary Key
 || Link | Primary Key
+
   Devices | Attributes | Primary Key
   --------- | :--------: | -------
 || Model | Primary Key
 || Name |
 || Type |
 || Carrier |
+
   Customers | Attributes | Primary Key
   --------- | :--------: | -------
 || Id | Primary Key
@@ -29,11 +31,13 @@
 || RegDate |
 || Tier |
 || NumReg |
+
   Emails | Attributes | Primary Key
   --------- | :--------: | -------
 || Id |
 || Customer |
 || Domain |
+
   Registrations | Attributes | Primary Key
   --------- | :--------: | -------
 || Id | Primary Key
@@ -43,17 +47,20 @@
 || PurchaseCity |
 || Ecomm |
 || Serial |
+
   Campaigns | Attributes | Primary Key
   --------- | :--------: | -------
 || Id | Primary Key
 || Name |
 || Audience |
+
   Messages | Attributes | Primary Key
   --------- | :--------: | -------
 || DeployId | Primary Key
 || DeployDate | 
 || Subject |
 || Version |
+
   Events| Attributes | Primary Key
   --------- | :--------: | -------
 || TypeId | Primary Key
