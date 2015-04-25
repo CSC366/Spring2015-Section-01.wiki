@@ -4,9 +4,9 @@
 
   Tables | Attributes | Primary Key
   --------- | :--------: | -------
-  RegSources | | 
-  || Id | Primary Key
-  || Name |
+RegSources | | 
+|| Id | Primary Key
+|| Name |
 URLs | | 
 || URL | Primary Key
 || Link | Primary Key
