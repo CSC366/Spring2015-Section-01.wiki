@@ -1,16 +1,16 @@
 Tables | Attributes | Primary Key
 --------- | -------- | -------
 RegSources | | 
-| Id | Primary Key
-| Name |
+|| Id | Primary Key
+|| Name |
 URLs | | 
-| URL | Primary Key
-| Link | Primary Key
+|| URL | Primary Key
+|| Link | Primary Key
 Devices | | 
-| Model | Primary Key
-| Name |
-| Type |
-| Carrier |
+|| Model | Primary Key
+|| Name |
+|| Type |
+|| Carrier |
 Customers | | 
 | Id | Primary Key
 | ZIP |
