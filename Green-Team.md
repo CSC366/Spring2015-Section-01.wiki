@@ -6,8 +6,8 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 * [Database Design (PDF)](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/GreenTeam_DatabaseRedesign.pdf)
 * [Functional Dependencies](#functional-dependencies)
 * Logical Database Design
-  * DB-setup.sql
-  * DB-cleanup.sql
+  * [DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/DB-setup.sql)
+  * [DB-cleanup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/DB-cleanup.sql)
 * [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
 
 ## Change Log
