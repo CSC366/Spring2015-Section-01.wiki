@@ -9,8 +9,11 @@
 
   URLS | Attributes | Primary Key
   --------- | :--------: | -------
-|| URL | Primary Key
-|| Link | Primary Key
+|| Id | Primary Key
+|| URL |
+|| Link |
+
+* Attributes (URL, Link) form a unique key
 
   Devices | Attributes | Primary Key
   --------- | :--------: | -------
@@ -68,5 +71,6 @@
 
   Events| Attributes | Primary Key
   --------- | :--------: | -------
-|| TypeId | Primary Key
+|| Id | Primary Key
+|| TypeId |
 || TypeName |
