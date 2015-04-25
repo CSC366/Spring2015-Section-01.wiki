@@ -128,6 +128,12 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * Changed name of relationship between Events and Links to get rid of duplicate entries.
 
 ### Functional Dependencies (Lab 3)
+* Registration Source ID -> Registration Source Name
+* CustomerID -> Registration Date, Zip, State, Gender, Income Level, Permission, Language, Customer Tier, Number of Registrations, RegistrationSourceId, RegistrationSourceName
+* EmailID -> CustomerID, Email Domain
+* RegistrationID -> Device Model, Serial Number, RegistrationDate, Purchase Date, Purchase Store Name, Purchase Store State, Purchase Store City, Ecomm Flag
+* Event Type ID -> Event Type Name
+* Device Model -> Device Name, Device Type, Carrier
 
 ## Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
