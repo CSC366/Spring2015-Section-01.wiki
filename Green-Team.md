@@ -174,8 +174,10 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 * CREATE TABLE Events (
   * EventDate DATETIME,
+  * LinkName VARCHAR(64),
+  * LinkURL VARCHAR(128),
   * EventTypeId INT,
-  * CONSTRAINT PK_Events PRIMARY KEY (EventDate),
+  * CONSTRAINT PK_Events PRIMARY KEY (EventDate, LinkName, LinkURL),
   * CONSTRAINT FK_EventType FOREIGN KEY (EventTypeId)
   * REFERENCES EventTypes(EventTypeId),
   * CONSTRAINT FK_Links FOREIGN KEY (LinkName, LinkURL)
