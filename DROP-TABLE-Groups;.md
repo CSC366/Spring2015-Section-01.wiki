@@ -15,5 +15,6 @@
 
 ## [Logic Database Design](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-Logic-Database-Design)
 
+## [SQL Files](https://github.com/CSC366/Spring2015-Section-01/tree/master/DROP%20TABLE%20Groups%3B)
 
 ![](http://imgs.xkcd.com/comics/exploits_of_a_mom.png)
