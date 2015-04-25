@@ -1,22 +1,53 @@
-__List of relational tables in the database.__  
-
 Tables | Attributes | Primary Key
 --------- | -------- | -------
-x | Id | Primary Key
-x | Name | x
 RegSources | | 
+| Id | Primary Key
+| Name |
 URLs | | 
+| URL | Primary Key
+| Link | Primary Key
 Devices | | 
+| Model | Primary Key
+| Name |
+| Type |
+| Carrier |
 Customers | | 
+| Id | Primary Key
+| ZIP |
+| State |
+| Gender |
+| Income |
+| Permission |
+| Language |
+| RegDate |
+| Tier |
+| NumReg |
 Emails | | 
+| Id |
+| Customer |
+| Domain |
 Registrations | | 
+| Id | Primary Key
+| PurchaseDate |
+| PurchaseStore |
+| PurchaseState |
+| PurchaseCity |
+| Ecomm |
+| Serial |
 Campaigns | | 
-Messages | | 
+| Id | Primary Key
+| Name |
+| Audience |
+Messages | |
+| DeployId | Primary Key
+| DeployDate | 
+| Subject |
+| Version |
 Events | | 
+| TypeId | Primary Key
+| TypeName |
 
-__For each relational table, list of all attributes.__  
-* 
-__Identification of primary keys for all tables.__  
+
 __Identification of any foreign keys (this can be done on separate
 lines, in the form, "Attributes X, Y, Z are a foreign key
 referencing table R".__  
