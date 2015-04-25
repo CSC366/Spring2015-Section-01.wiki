@@ -72,7 +72,7 @@ CREATE TABLE Events (
 
 ***
 
-## Cleanup
+### Cleanup
 
 DROP TABLE Events;  
 DROP TABLE Messages;  
