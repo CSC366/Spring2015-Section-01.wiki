@@ -54,7 +54,7 @@ CREATE TABLE Registrations (
 CREATE TABLE Campaigns (  
 &nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY AUTO_INCREMENT,  
 &nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(50) NOT NULL,  
-&nbsp;&nbsp;&nbsp;&nbsp;Audience VARCHAR(25),  
+&nbsp;&nbsp;&nbsp;&nbsp;Audience VARCHAR(25)  
 );  
 
 CREATE TABLE Messages (  
