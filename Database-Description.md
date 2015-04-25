@@ -31,12 +31,17 @@
 || RegDate |
 || Tier |
 || NumReg |
+|| RegSrc |
+
+* Attribute RegSrc is a foreign key referencing Id in table "RegSources"
 
   Emails | Attributes | Primary Key
   --------- | :--------: | -------
 || Id |
 || Customer |
 || Domain |
+
+* Customer is a foreign key referencing Id in table "Customers"
 
   Registrations | Attributes | Primary Key
   --------- | :--------: | -------
