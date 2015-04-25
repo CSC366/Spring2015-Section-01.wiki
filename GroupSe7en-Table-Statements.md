@@ -6,10 +6,10 @@ CREATE TABLE RegSources (
 );
 
 CREATE TABLE URLs (  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT AUTO_INCREMENT PRIMARY KEY,  
 &nbsp;&nbsp;&nbsp;&nbsp;URL VARCHAR(255),  
 &nbsp;&nbsp;&nbsp;&nbsp;Link VARCHAR(25),  
-&nbsp;&nbsp;&nbsp;&nbsp;PRIMARY KEY (URL, Link)  
-&nbsp;&nbsp;&nbsp;&nbsp;UNIQUE (URL, Link)
+&nbsp;&nbsp;&nbsp;&nbsp;UNIQUE (URL, Link)  
 );
 
 CREATE TABLE Devices (  
@@ -20,7 +20,7 @@ CREATE TABLE Devices (
 );  
 
 CREATE TABLE Customers (  
-&nbsp;&nbsp;&nbsp;&nbsp;Id VARCHAR(30) PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT NOT NULL PRIMARY KEY,  
 &nbsp;&nbsp;&nbsp;&nbsp;Zip INT,  
 &nbsp;&nbsp;&nbsp;&nbsp;State CHAR(2),  
 &nbsp;&nbsp;&nbsp;&nbsp;Gender CHAR(1),  
@@ -53,9 +53,8 @@ CREATE TABLE Registrations (
 
 CREATE TABLE Campaigns (  
 &nbsp;&nbsp;&nbsp;&nbsp;Id INT PRIMARY KEY AUTO_INCREMENT,  
-&nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(50) PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Name VARCHAR(50) NOT NULL,  
 &nbsp;&nbsp;&nbsp;&nbsp;Audience VARCHAR(25),  
-&nbsp;&nbsp;&nbsp;&nbsp;UNIQUE (Name)
 );  
 
 CREATE TABLE Messages (  
@@ -66,6 +65,7 @@ CREATE TABLE Messages (
 );
 
 CREATE TABLE Events (  
-&nbsp;&nbsp;&nbsp;&nbsp;TypeId PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;Id INT AUTO_INCREMENT PRIMARY KEY,  
+&nbsp;&nbsp;&nbsp;&nbsp;TypeId VARCHAR(20),  
 &nbsp;&nbsp;&nbsp;&nbsp;TypeName VARCHAR(20)  
 );
