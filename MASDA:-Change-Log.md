@@ -23,5 +23,6 @@ Version 1.0.3
 - Assigned relationship set names for (Events, Event Type ID) and (Model, Carrier)  
 - Changed primary key Audience to attribute of entity set Campaign  
 - Set One-to-One relationship set between entity set Stores and entity set Registrations  
-- Removed constraint between relationship Bought at and entity set Registrations
+- Removed constraint between relationship Bought at and entity set Registrations  
+- Removed all discriminators from entity set Stores  
 *Updated April 24, 2015  
