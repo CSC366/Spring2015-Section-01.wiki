@@ -1,1 +1,1 @@
-[Logic Database Design](https://docs.google.com/spreadsheets/d/1IaiLkLyC-Cb81g78Bed3yGnf8Gs1_U3GJQ5YSe5PF90/edit#gid=1641908685)
+[Logic Database Design](https://docs.google.com/spreadsheets/d/1pTMmWL_FCarESLrq13GjWpkBCGK3P1G_3y_kQ5LykgI/edit#gid=0)
