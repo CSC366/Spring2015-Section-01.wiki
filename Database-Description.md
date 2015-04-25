@@ -12,40 +12,40 @@ Devices | |
 || Type |
 || Carrier |
 Customers | | 
-| Id | Primary Key
-| ZIP |
-| State |
-| Gender |
-| Income |
-| Permission |
-| Language |
-| RegDate |
-| Tier |
-| NumReg |
+|| Id | Primary Key
+|| ZIP |
+|| State |
+|| Gender |
+|| Income |
+|| Permission |
+|| Language |
+|| RegDate |
+|| Tier |
+|| NumReg |
 Emails | | 
-| Id |
-| Customer |
-| Domain |
+|| Id |
+|| Customer |
+|| Domain |
 Registrations | | 
-| Id | Primary Key
-| PurchaseDate |
-| PurchaseStore |
-| PurchaseState |
-| PurchaseCity |
-| Ecomm |
-| Serial |
+|| Id | Primary Key
+|| PurchaseDate |
+|| PurchaseStore |
+|| PurchaseState |
+|| PurchaseCity |
+|| Ecomm |
+|| Serial |
 Campaigns | | 
-| Id | Primary Key
-| Name |
-| Audience |
+|| Id | Primary Key
+|| Name |
+|| Audience |
 Messages | |
-| DeployId | Primary Key
-| DeployDate | 
-| Subject |
-| Version |
+|| DeployId | Primary Key
+|| DeployDate | 
+|| Subject |
+|| Version |
 Events | | 
-| TypeId | Primary Key
-| TypeName |
+|| TypeId | Primary Key
+|| TypeName |
 
 
 __Identification of any foreign keys (this can be done on separate
