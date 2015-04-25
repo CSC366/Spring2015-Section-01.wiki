@@ -1,4 +1,5 @@
 __List of relational tables in the database.__  
+
 --------- | -------- | -------
 Tables | Attributes | Primary Key
  | Id | Primary Key
