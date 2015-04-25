@@ -2,20 +2,23 @@
 
 * List of Tables, Attributes and Primary Keys
 
-  Tables | Attributes | Primary Key
+  RegSources | Attributes | Primary Key
   --------- | :--------: | -------
-RegSources | | 
 || Id | Primary Key
 || Name |
-URLs | | 
+
+  URLS | Attributes | Primary Key
+  --------- | :--------: | -------
 || URL | Primary Key
 || Link | Primary Key
-Devices | | 
+  Devices | Attributes | Primary Key
+  --------- | :--------: | -------
 || Model | Primary Key
 || Name |
 || Type |
 || Carrier |
-Customers | | 
+  Customers | Attributes | Primary Key
+  --------- | :--------: | -------
 || Id | Primary Key
 || ZIP |
 || State |
@@ -26,11 +29,13 @@ Customers | |
 || RegDate |
 || Tier |
 || NumReg |
-Emails | | 
+  Emails | Attributes | Primary Key
+  --------- | :--------: | -------
 || Id |
 || Customer |
 || Domain |
-Registrations | | 
+  Registrations | Attributes | Primary Key
+  --------- | :--------: | -------
 || Id | Primary Key
 || PurchaseDate |
 || PurchaseStore |
@@ -38,16 +43,19 @@ Registrations | |
 || PurchaseCity |
 || Ecomm |
 || Serial |
-Campaigns | | 
+  Campaigns | Attributes | Primary Key
+  --------- | :--------: | -------
 || Id | Primary Key
 || Name |
 || Audience |
-Messages | |
+  Messages | Attributes | Primary Key
+  --------- | :--------: | -------
 || DeployId | Primary Key
 || DeployDate | 
 || Subject |
 || Version |
-Events | | 
+  Events| Attributes | Primary Key
+  --------- | :--------: | -------
 || TypeId | Primary Key
 || TypeName |
 
