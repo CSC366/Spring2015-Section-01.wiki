@@ -6,13 +6,13 @@
 * Max Linsenbard
 
 
-## Simplified Database Design (Lab 1)
+# Simplified Database Design (Lab 1)
 [Simple Database Design Image](http://i.imgur.com/qapWaYN.png)
 
-## Database Design Document (Lab 2)
+# Database Design Document (Lab 2)
 [ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/552b0de4-2044-4e28-81af-69180a00ce7d)
 
-## Database Redesign (Lab 3)
+# Database Redesign (Lab 3)
 [ER Model PDF Download](https://www.lucidchart.com/publicSegments/view/5535433a-cb90-4e9e-a1e3-68410a00c8b8)
 
 ## List of Entity Sets
@@ -116,6 +116,14 @@
 
 * __PointTo(Links, URLs)(Many-to-One)(Weak set identifier):__  
 
+### Functional Dependencies (Lab 3)
+* Registration Source ID -> Registration Source Name
+* CustomerID -> Registration Date, Zip, State, Gender, Income Level, Permission, Language, Customer Tier, Number of Registrations, RegistrationSourceId, RegistrationSourceName
+* EmailID -> CustomerID, Email Domain
+* RegistrationID -> Device Model, Serial Number, RegistrationDate, Purchase Date, Purchase Store Name, Purchase Store State, Purchase Store City, Ecomm Flag
+* Event Type ID -> Event Type Name
+* Device Model -> Device Name, Device Type, Carrier
+
 ### Change Log (Lab 3)
 There are the following differences between the Lab 2 and Lab 3 submissions:
 * ‘Come from’ relationship added between Registrations and RegistrationSources entities
@@ -127,19 +135,14 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * Added CustomerKey to Customer table for better scalability.
 * Changed name of relationship between Events and Links to get rid of duplicate entries.
 
+# 5th Times a charm (Lab 5)
+[Final Database Design v4](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
+
 ### Change Log (Lab 5)
 * 4/27 - Removing relation from EmailIDs to Campaigns since they're not directly related.
 * 4/27 - Completely revamped ER model based on changes discussed in class on Mon. 4/27.
 
-### Functional Dependencies (Lab 3)
-* Registration Source ID -> Registration Source Name
-* CustomerID -> Registration Date, Zip, State, Gender, Income Level, Permission, Language, Customer Tier, Number of Registrations, RegistrationSourceId, RegistrationSourceName
-* EmailID -> CustomerID, Email Domain
-* RegistrationID -> Device Model, Serial Number, RegistrationDate, Purchase Date, Purchase Store Name, Purchase Store State, Purchase Store City, Ecomm Flag
-* Event Type ID -> Event Type Name
-* Device Model -> Device Name, Device Type, Carrier
-
-## Linked Pages
+## Other Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
 * [QA Notes] (http://pastebin.com/wYjq4pJX)
 * [Table Statements] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Table-Statements)
