@@ -167,6 +167,9 @@
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7885189/L.png)
 
+## Statements
+[Statements](https://github.com/CSC366/Spring2015-Section-01/wiki/Table-Statements)
+
 ## Change Log
 [Change Log](https://github.com/CSC366/Spring2015-Section-01/wiki/SELECT-*-FROM-JoPo;-Change-Log)
 
