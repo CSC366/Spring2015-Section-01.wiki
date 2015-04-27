@@ -127,6 +127,10 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * Added CustomerKey to Customer table for better scalability.
 * Changed name of relationship between Events and Links to get rid of duplicate entries.
 
+### Change Log (Lab 5)
+* 4/27 - Removing relation from EmailIDs to Campaigns since they're not directly related.
+* 4/27 - Completely revamped ER model based on changes discussed in class on Mon. 4/27.
+
 ### Functional Dependencies (Lab 3)
 * Registration Source ID -> Registration Source Name
 * CustomerID -> Registration Date, Zip, State, Gender, Income Level, Permission, Language, Customer Tier, Number of Registrations, RegistrationSourceId, RegistrationSourceName
