@@ -16,7 +16,6 @@
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | **email_id** | int | Unique Identifier of the customer email address |
-| customer_id | int | Unique customer Identifier |
 | email_domain | String | Domain of customer email |
 | audience | String | Customer segment
 
@@ -63,8 +62,6 @@
 ###Event Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **email_id** | int | Unique identifier of the email ID |
-| **event_type_id** | int | ID for email event types |
 | event_date | Date | When event happened
 
 ###EventTypes Entity Set:
@@ -73,13 +70,13 @@
 | **event_type_id** | int | ID for email event types |
 | **event_type_name** | String | Email event type
 
-###Campaign Entity Set:	
+###EmailSent Entity Set:	
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | **campaign_name** | String | Name of email campaign |
 | **version** | String | Creative version |
 | subject_line | String | Email subject line |
-| audience | String | Customer segment
+| **audience** | String | Customer segment
 
 ###Deployment Entity Set:		
 | Name        | Type           | Description  |
@@ -121,18 +118,20 @@
 * CustomerAccount participates in RegistrationLocation
 * Possesses(CustomerAccount, CustomerEmail)
   * one-to-many
-* IsSentTo(Campaign, CustomerEmail)
-  * one-to-many
-* Campaign participates in CustomerEmail
-* Occurs(Event, IsSentTo(CustomerEmail, Campaign))
-  * many-to-one
+* IsSentTo(EmailSent, CustomerEmail)
+  * many-to-many
+* EmailSent participates in CustomerEmail
+* Happens(Event, IsSentTo(CustomerEmail, EmailSent))
+  * many-to-many
+* Link(Links, Happens(Event, IsSentTo(CustomerEmail, EmailSent)))
+  * many-to-many
 * Is(Event, EventType)
   * one-to-one
 * Event participates in EventType
-* ConsistsOf(Campaign, Deployments)
+* ConsistsOf(EmailSent, Deployments)
   * one-to-many
-* Deployments participates in Campaign
-* LinksTo(Campaign, Link)
+* Deployments participates in EmailSent
+* LinksTo(EmailSent, Link)
   * one-to-many
 
 
@@ -153,16 +152,17 @@
    * Serial Number → Device Model, Purchase Date, Purchase Store Name, Purchase Store City, Purchase Store State, Ecomm Flag
 
 ### Email Event Data
-   * EmailID, Campaign Name, Deployment Date, Event Type Name → Event Type ID
+   * EmailID, Campaign Name, Deployment Date, Event Type ID → Event Type Name
    * Event Type ID, Link Name, URL → Event Type Name
-   * Campaign Name, Version, Deployment ID → Subject Line, Audience
+   * Campaign Name, Version, Audience → Subject Line
    * EmailID, Event Date, Deployment ID, Event Type ID → Campaign
    * EmailID → Audience
    * Deployment ID → Deployment Date
    * Link Name → URL
 
 ### Device Data 
-   * Device Name, Carrier → Device Model, Device Type
+   * Device Name → Device Type
+   * Device Model → Device Type
 
 ## Entity Relationship Model
 ![Entity Relationship Model](http://www.gliffy.com/go/publish/image/7885189/L.png)
