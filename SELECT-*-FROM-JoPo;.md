@@ -70,7 +70,7 @@
 | **event_type_id** | int | ID for email event types |
 | **event_type_name** | String | Email event type
 
-###EmailSent Entity Set:	
+###EmailMessage Entity Set:	
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | **campaign_name** | String | Name of email campaign |
@@ -118,20 +118,20 @@
 * CustomerAccount participates in RegistrationLocation
 * Possesses(CustomerAccount, CustomerEmail)
   * one-to-many
-* IsSentTo(EmailSent, CustomerEmail)
+* IsSentTo(EmailMessage, CustomerEmail)
   * many-to-many
-* EmailSent participates in CustomerEmail
-* Happens(Event, IsSentTo(CustomerEmail, EmailSent))
+* EmailMessage participates in CustomerEmail
+* Happens(Event, IsSentTo(CustomerEmail, EmailMessage))
   * many-to-many
-* Link(Links, Happens(Event, IsSentTo(CustomerEmail, EmailSent)))
+* Link(Links, Happens(Event, IsSentTo(CustomerEmail, EmailMessage)))
   * many-to-many
 * Is(Event, EventType)
   * one-to-one
 * Event participates in EventType
-* ConsistsOf(EmailSent, Deployments)
+* ConsistsOf(EmailMessage, Deployments)
   * one-to-many
-* Deployments participates in EmailSent
-* LinksTo(EmailSent, Link)
+* Deployments participates in EmailMessage
+* LinksTo(EmailMessage, Link)
   * one-to-many
 
 
