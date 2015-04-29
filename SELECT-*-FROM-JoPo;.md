@@ -74,9 +74,9 @@
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | **campaign_name** | String | Name of email campaign |
-| **version** | String | Creative version |
+| version | String | Creative version |
 | subject_line | String | Email subject line |
-| **audience** | String | Customer segment
+| audience | String | Customer segment
 
 ###Deployment Entity Set:		
 | Name        | Type           | Description  |
