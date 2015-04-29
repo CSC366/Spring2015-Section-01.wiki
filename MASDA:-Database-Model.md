@@ -49,13 +49,13 @@ Links to: One-to-Many, Strong, none
 
 Receive: One-to-Many, Weak, none
 
-Participate in: Many-to-One, Strong, none
-
 Generate: One-to-Many, Strong, none
 
 One of: One-to-Many, Weak, none
 
-Contain: Many-to-One, Weak, none
+Contain: Many-to-One, Weak, none  
+  
+Clicked: Many-to-One, Strong, none  
 
 
 [MASDA Mainpage](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA) 
