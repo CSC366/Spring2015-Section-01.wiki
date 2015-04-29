@@ -24,9 +24,7 @@ Messages(**_Campaign Name_** [String], **_Audience_** [String] **_Version_** [In
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
-Stores(Store Name [String], Store State [String], Store City [String], Ecomm Flag [Int])
-
-Events(**Event Date** [DATETIME])
+Stores(Store Name [String], Store State [String], Store City [String], Ecomm Flag [Int])  
 
 Link(**Link Name** [String], **_URL_** [String])  
   
@@ -49,7 +47,7 @@ Links to: One-to-Many, Strong, none
 
 Receive: One-to-Many, Weak, none
 
-Generate: One-to-Many, Strong, none
+Generate: One-to-Many, Strong, event_date [DATETIME]  
 
 One of: One-to-Many, Weak, none
 
