@@ -16,5 +16,6 @@
 * Add Keys to Entities Description. (4/27/15)  
 * Add new aggregate to Entities Description. (4/27/15) 
 * Move Deploument_Date from Messages to Email_Sent. (4/27/15)
-* Removed from Customers all attributes but Customer ID and made a new Entity called Customers_Data. (4/28/15)
-
+* Culled from Customers all attributes but Customer ID and made a new Entity called Customers_Data. (4/28/15)
+* Culled from Customers attribute Number of Registrations and placed into the Device Registrations Entity. (4/28/15)
+* Added Has_Data relationship between Customers and Customers_Data (4/28/15)
