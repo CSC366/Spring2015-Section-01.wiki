@@ -128,7 +128,7 @@
 * Is(Event, EventType)
   * one-to-one
 * Event participates in EventType
-* ConsistsOf(EmailMessage, Deployments)
+* ConsistsOf(IsSentTo(CustomerEmail, EmailMessage), Deployments)
   * one-to-many
 * Deployments participates in EmailMessage
 * LinksTo(EmailMessage, Link)
