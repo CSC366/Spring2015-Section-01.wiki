@@ -138,9 +138,11 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 # 5th Times a charm (Lab 5)
 [Final Database Design v4](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
 
-* To be changed: 
-** Make email messages weak with sentTo being the owning relationship
-** 
+To be changed: 
+* Make email messages weak with sentTo being the owning relationship
+* Change deviceDetails to devices
+* Make the line from emailMessages to distribute bolded
+* Contains should point to emailMessages instead of the aggregate
 
 ### Change Log (Lab 5)
 * 4/27 - Removing relation from EmailIDs to Campaigns since they're not directly related.
