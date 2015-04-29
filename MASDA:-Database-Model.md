@@ -14,23 +14,21 @@ Model(**_Device Model_** [String], Device Name [String], Device Type [String], C
 
 Email Addresses(**_Email Id_** [Int], Email Domain [String])
 
-Campaign(**_Campaign Name_** [String], Audience [String])
-
-Link(**Link Name** [String], **_URL_** [String])
-
 Event Type(**_Event Type ID_** [String], Event Type Name)
 
 Carrier(**_Carrier_** [String])
-
+  
+Messages(**_Campaign Name_** [String], **_Audience_** [String] **_Version_** [Int], Subject Line [String], Deployment Date [Date], Deployment Id [String])  
+  
 ## Weak Entity Sets (Discriminators in bold)
 
 Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
 
 Stores(Store Name [String], Store State [String], Store City [String], Ecomm Flag [Int])
 
-Emails(**Version** [Int], **Subject Line** [String], **Deployment Date** [Date], **Deployment Id** [String])
-
 Events(**Event Date** [DATETIME])
+
+Link(**Link Name** [String], **_URL_** [String])  
   
 ## Relationship sets (Participating Entities, Type, Weak/Strong, Attributes)
 Creates: One-to-One, Weak, none
