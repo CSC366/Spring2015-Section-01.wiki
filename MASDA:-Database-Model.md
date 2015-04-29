@@ -45,7 +45,7 @@ Uses: Many-to-One, Strong, none
 
 Links to: One-to-Many, Strong, none
 
-Receive: One-to-Many, Weak, none
+Receive: One-to-Many, Strong, none
 
 Generate: One-to-Many, Strong, event_date [DATETIME]  
 
