@@ -10,7 +10,7 @@ Registrations(**_Reg ID_** [String],Reg Source Id [String], Reg Source Name [Str
 
 Devices(**_Serial Number_** [String])
 
-Model(**_Device Model_** [String], Device Name [String], Device Type [String], Carrier [String])
+Model(**_Device Model_** [String], Device Name [String], Device Type [String])
 
 Email Addresses(**_Email Id_** [Int], Email Domain [String])
 
