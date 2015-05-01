@@ -10,7 +10,7 @@
 
 * [Device Registrations: CP_Device.csv (~6.1Meg)](http://www.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/01/data/CP_Device.csv)
 
-* [Email Events: CP_Email.csv (~51Meg)](http://www.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/01/data/CP_Email.csv)
+* [Email Events: CP_Email2.csv (~51Meg)](http://www.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/01/data/CP_Email.csv)  **NEW! (Friday, May 1, 2015)**
 
 * [Device Models: CP_Device_Model.csv (~83K)](http://www.csc.calpoly.edu/~dekhtyar/366-Spring2015/project/01/data/CP_Device_Model.csv)
 
