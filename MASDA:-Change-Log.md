@@ -26,3 +26,10 @@ Version 1.0.3
 - Removed constraint between relationship Bought at and entity set Registrations  
 - Removed all discriminators from entity set Stores  
 *Updated April 24, 2015  
+
+Version 1.0.4 (Why are we preparing for so many potential versions?)
+- Renamed Emails to Messages and made it strong as opposed to weak
+- Removed Campaigns entity, folded it into Messages
+- Aggregated Email Addresses and Messages
+- Removed Events and replaced it's position with Event Type
+- Connected Links to the aggregation of Event Types and Messages
