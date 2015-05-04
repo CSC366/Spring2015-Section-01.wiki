@@ -7,7 +7,7 @@
 [Logical Database Design]
 (https://docs.google.com/spreadsheets/d/1jBxCGkCLaf_r7a-X7MFpXIgoH_PGHryC727yijhliRI/edit?usp=sharing)
 
-[DDL Create Commands for Database](https://docs.google.com/document/d/11jY3GwfDTceVAOMdgXtnv3alsurwc6I4I0WYh3K1L9I/edit?usp=sharing)
+[DDL Create Commands .sql file](https://drive.google.com/file/d/0Bz4JhUwlz6WcdFZuaEVQbHlubFE/view?usp=sharing)
 
-[DDL Delete Commands]
-(https://docs.google.com/document/d/1MsRMKEnJkhIScoW6Zra-1DqmssenjImGy9YXaz4uv88/edit?usp=sharing)
+[DDL Delete Commands .sql file]
+(https://drive.google.com/file/d/0Bz4JhUwlz6WcTldNVXVDWW5JTGc/view?usp=sharing)
