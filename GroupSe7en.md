@@ -135,7 +135,8 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * Added CustomerKey to Customer table for better scalability.
 * Changed name of relationship between Events and Links to get rid of duplicate entries.
 
-# 5th Times a charm (Lab 5)
+# Lab 5
+## Final ER Model (other data above)
 [Final Database Design v4](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
 
 To be changed: 
