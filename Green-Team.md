@@ -12,6 +12,8 @@ Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 ## Change Log
 
+**05/04/15**
+* Changed E-R model to reflect two small changes
 **04/24/15**
 * Moved Audience, Version, and SubjectLine from EmailCampaigns to EmailMessages
 * Changed Events to weak entity set
