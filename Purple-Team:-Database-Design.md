@@ -11,3 +11,6 @@
 
 [DDL Delete Commands .sql file]
 (https://drive.google.com/file/d/0Bz4JhUwlz6WcTldNVXVDWW5JTGc/view?usp=sharing)
+
+[Lab 5 .pdf Deliverable]
+(https://drive.google.com/file/d/0Bz4JhUwlz6WcWHJZSzZ4dEFVWTA/view?usp=sharing)
