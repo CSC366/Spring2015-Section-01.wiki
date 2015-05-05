@@ -2,11 +2,12 @@
 
 Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
-## Links
+## Documents
 * [lab5-GreenTeam.pdf](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/GreenTeam_DatabaseRedesign.pdf)
 * [DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/DB-setup.sql)
 * [DB-cleanup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/DB-cleanup.sql)
-* [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
+
+## [Q&A](https://github.com/CSC366/Spring2015-Section-01/wiki/Green-Team:-Q&A)
 
 ## Functional Dependencies
 
