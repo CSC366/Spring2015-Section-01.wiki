@@ -1,3 +1,4 @@
+Changes to the Database Model Design  
 Version 1.0.0  
 - Assigned attribute types such as int and string to database attributes  
 - Changed attribute Link Name of entity set Link to a unique attribute  
