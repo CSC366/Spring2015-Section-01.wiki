@@ -15,6 +15,6 @@
 [Questions](https://github.com/CSC366/Spring2015-Section-01/wiki/MASDA:-Q&A)  
 
 ## Lab 5 Documents
-[lab5-MASDA](https://drive.google.com/open?id=0BzcUBkGFxmcMV1NnS1FHR3JldDA&authuser=0)
+[lab5-MASDA](https://www.dropbox.com/s/jkw0kd0clglqb3k/lab5-MASDA.pdf?dl=0)
 
-[DB-setup.sql](https://drive.google.com/open?id=0BzcUBkGFxmcMQkY1c1FlN2JWLVE&authuser=0)
+[DB-setup.sql](https://www.dropbox.com/s/rcznv4tydzh0id0/DB-setup.sql?dl=0)
