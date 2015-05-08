@@ -19,4 +19,6 @@
 
 ## [Functional Dependencies](https://github.com/CSC366/Spring2015-Section-01/wiki/DROP-TABLE-Groups;-Functional-Dependencies)
 
+## [Lab 5 PDF](https://drive.google.com/file/d/0B53wUCs0Kx9nLWxxdEI4YU5aU1k/view?usp=sharing)
+
 ![](http://imgs.xkcd.com/comics/exploits_of_a_mom.png)
