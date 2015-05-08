@@ -4,7 +4,7 @@
 ![](http://puu.sh/hxPeL/6a14b84ab4.png)
 
 ## Entity Sets (Primary keys in italics and bold)
-Customer Account(**_Customer Id_** [String], Permission [String], Reg Date [DATE], Customer Tier [String], Number Registrations [Int])
+Customer Account(**_Customer Id_** [String], Permission [String], **_Gender_** [string], **_Reg Date_** [DATE], Customer Tier [String], Number Registrations [Int])
 
 Registrations(**_Reg ID_** [String],Reg Source Id [String], Reg Source Name [String], Reg Date [DATE])
 
@@ -22,7 +22,7 @@ Messages(**_Campaign Name_** [String], **_Audience_** [String] **_Version_** [In
   
 ## Weak Entity Sets (Discriminators in bold)
 
-Customer(Income [Double], Zip [Int], State [String], Gender [String], Language [String])
+Customer(Income [Double], Zip [Int], State [String], Language [String])
 
 Stores(Store Name [String], Store State [String], Store City [String], Ecomm Flag [Int])  
 
