@@ -19,3 +19,5 @@
 * Culled from Customers all attributes but Customer ID and made a new Entity called Customers_Data. (4/28/15)
 * Culled from Customers attribute Number of Registrations and placed into the Device Registrations Entity. (4/28/15)
 * Added Has_Data relationship between Customers and Customers_Data (4/28/15)
+* Expanded Email_Sent unique constraint to include Deployment ID and Date (4/29/15)
+
