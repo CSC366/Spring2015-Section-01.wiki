@@ -34,3 +34,7 @@ Version 1.0.4 (Why are we preparing for so many potential versions?)
 - Aggregated Email Addresses and Messages
 - Removed Events and replaced it's position with Event Type
 - Connected Links to the aggregation of Event Types and Messages
+
+Version 1.0.5
+-Moved Gender to Customer account
+-Changed Customer Account primary key to include gender and reg_date due to data issues
