@@ -137,7 +137,7 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 
 # Lab 5
 ## Final ER Model (other data above)
-[Final Database Design v4](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
+[lab5-teamName.pdf](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
 
 ### Change Log (Lab 5)
 * 4/27 - Removing relation from EmailIDs to Campaigns since they're not directly related.
