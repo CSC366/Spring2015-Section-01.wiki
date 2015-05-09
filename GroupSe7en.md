@@ -145,12 +145,13 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 ### Change Log (Lab 5)
 * 4/27 - Removing relation from EmailIDs to Campaigns since they're not directly related.
 * 4/27 - Completely revamped ER model based on changes discussed in class on Mon. 4/27.
-
-To be changed: 
-* Make email messages weak with sentTo being the owning relationship
-* Change deviceDetails to devices
-* Make the line from emailMessages to distribute bolded
-* Contains should point to emailMessages instead of the aggregate
+* 4/27 - Removed some details from the DeviceDetails entity since we learned much of the data was incomplete. Renamed entity back to Devices.
+* 4/27 - created an aggregation around emails and emailMessages (now named just messages) since they're required to distinctly identify one another.
+* 4/27 - created an aggregation around the email/Messages aggregate and the Events entity so that a relation could be made from the whole block of EmailIDs/Messages/Events to Campaigns and EventTypes.
+* 4/29 Made email messages weak with sentTo being the owning relationship
+* 4/29 Changed deviceDetails to devices
+* 4/29 Made the line from emailMessages to distribute bolded
+* 4/29 Contains should point to emailMessages instead of the aggregate
 
 ## Other Linked Pages
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
