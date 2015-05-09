@@ -139,6 +139,9 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 ## Final ER Model (other data above)
 [lab5-teamName.pdf](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
 
+## Database Setup SQL file
+[DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/Team_Se7en/DB-setup.sql)
+
 ### Change Log (Lab 5)
 * 4/27 - Removing relation from EmailIDs to Campaigns since they're not directly related.
 * 4/27 - Completely revamped ER model based on changes discussed in class on Mon. 4/27.
