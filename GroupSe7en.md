@@ -137,7 +137,7 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 
 # Lab 5
 ## Final ER Model (other data above)
-[lab5-teamName.pdf](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
+[lab5-groupSe7en.pdf](https://www.lucidchart.com/publicSegments/view/553e8665-8c68-4de5-8534-3fad0a00d9ba)
 
 ## Database Setup SQL file
 [DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/Team_Se7en/DB-setup.sql)
