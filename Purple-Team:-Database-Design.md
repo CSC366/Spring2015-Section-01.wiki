@@ -12,5 +12,5 @@
 [DDL Delete Commands .sql file]
 (https://drive.google.com/file/d/0Bz4JhUwlz6WcTldNVXVDWW5JTGc/view?usp=sharing)
 
-[Lab 5 .pdf Deliverable]
+[lab5-PurpleTeam.pdf]
 (https://drive.google.com/file/d/0B7ZS76hMFCKId3B0RTRpM3JxaXM/view?usp=sharing)
