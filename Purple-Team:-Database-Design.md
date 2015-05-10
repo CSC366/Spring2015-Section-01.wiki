@@ -14,3 +14,5 @@
 
 [lab5-PurpleTeam.pdf]
 (https://drive.google.com/file/d/0B7ZS76hMFCKId3B0RTRpM3JxaXM/view?usp=sharing)
+
+[DB-setup.sql](https://docs.google.com/document/d/1tBR11kOLDzV3sBORKowegG80iny92UqU2AEJhUyVwZU/edit)
