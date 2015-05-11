@@ -13,6 +13,6 @@
 (https://drive.google.com/file/d/0Bz4JhUwlz6WcTldNVXVDWW5JTGc/view?usp=sharing)
 
 [lab5-PurpleTeam.pdf]
-(https://docs.google.com/document/d/1CpYYcsYoik1zquNmVsDOskYD6tdUzRfPQJl4xohBEyw/edit?usp=sharing)
+(https://drive.google.com/file/d/0B2Yath6D1f6hU01CWlppLUg3akk/view?usp=sharing)
 
 [DB-setup.sql](https://docs.google.com/document/d/1tBR11kOLDzV3sBORKowegG80iny92UqU2AEJhUyVwZU/edit)
