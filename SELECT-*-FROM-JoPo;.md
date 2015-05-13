@@ -52,11 +52,14 @@
 | **purchase_store_city** | String | Purchase store city |
 | ecomm_flag | boolean | ecommFlag
 
-###DeviceInformation Entity Set:
+###DeviceSerial Entity Set:
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
-| **serial_number** | String | Serial number |
-| device_model | String | Device model |
+| serial_number | String | Serial number |
+
+###DevicePurchaseDate Entity Set:
+| Name        | Type           | Description  |
+| ------------- |:-------------:| -----:|
 | purchase_date | Date | Purchase date 
 
 ###Event Entity Set:
