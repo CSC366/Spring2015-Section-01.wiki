@@ -85,7 +85,7 @@
 | Name        | Type           | Description  |
 | ------------- |:-------------:| -----:|
 | **deployment_id** | int | Batch ID |
-| deployment_date | Date | When email has been sent
+| **deployment_date** | Date | When email has been sent
 
 ###Link Entity Set:
 | Name        | Type           | Description  |
