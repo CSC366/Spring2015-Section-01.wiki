@@ -136,6 +136,8 @@
 * Deployments participates in EmailMessage
 * LinksTo(EmailMessage, Link)
   * one-to-many
+* ClickedLink(Event, Link)
+  * one-to-many
 
 
 ## Functional Dependencies
