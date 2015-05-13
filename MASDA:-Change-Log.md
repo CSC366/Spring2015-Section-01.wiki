@@ -38,3 +38,6 @@ Version 1.0.4 (Why are we preparing for so many potential versions?)
 Version 1.0.5
 -Moved Gender to Customer account
 -Changed Customer Account primary key to include gender and reg_date due to data issues
+
+Version 1.0.6
+- Added Deployment Date to primary key of messages
