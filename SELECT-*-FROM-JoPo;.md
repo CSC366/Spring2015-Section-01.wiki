@@ -182,4 +182,5 @@
 ## Lab 5 Deliverables
 
 [DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-setup.sql)
+
 [lab5-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab5-SELECT*FROMJoPo%3B.pdf)
