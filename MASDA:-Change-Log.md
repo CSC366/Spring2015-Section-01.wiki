@@ -27,20 +27,20 @@ Version 1.0.3
 - Removed constraint between relationship Bought at and entity set Registrations  
 - Removed all discriminators from entity set Stores  
 *Updated April 24, 2015  
-
-Version 1.0.4 (Why are we preparing for so many potential versions?)
-- Renamed Emails to Messages and made it strong as opposed to weak
-- Removed Campaigns entity, folded it into Messages
-- Aggregated Email Addresses and Messages
-- Removed Events and replaced it's position with Event Type
+  
+Version 1.0.4 (Why are we preparing for so many potential versions?)  
+- Renamed Emails to Messages and made it strong as opposed to weak  
+- Removed Campaigns entity, folded it into Messages  
+- Aggregated Email Addresses and Messages  
+- Removed Events and replaced it's position with Event Type  
 - Connected Links to the aggregation of Event Types and Messages  
 *Updated April 30, 2015  
   
-Version 1.0.5
--Moved Gender to Customer account
--Changed Customer Account primary key to include gender and reg_date due to data issues  
+Version 1.0.5  
+- Moved Gender to Customer account  
+- Changed Customer Account primary key to include gender and reg_date due to data issues  
 *Updated May 5, 2015  
   
-Version 1.0.6
+Version 1.0.6  
 - Added Deployment Date to primary key of messages  
 *Updated May 13, 2015  
