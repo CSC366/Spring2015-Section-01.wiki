@@ -14,3 +14,8 @@
 * Updated E-R Diagram to include aggregation for when an event occurs in relation to emails sent out for a campaign
 * Made Events a weak entity set because it determines EventType and the aggregation relationship between Campaign and CustomerEmail
 
+**Version 3.0** (Lab5 -- May 13,2015)
+ * Added DB-setup.sql
+ * Split up SerialNumber and PurchaseDate
+ * DeploymentId and DeploymentDate are primary keys rather than just DeploymentId
+
