@@ -33,11 +33,14 @@ Version 1.0.4 (Why are we preparing for so many potential versions?)
 - Removed Campaigns entity, folded it into Messages
 - Aggregated Email Addresses and Messages
 - Removed Events and replaced it's position with Event Type
-- Connected Links to the aggregation of Event Types and Messages
-
+- Connected Links to the aggregation of Event Types and Messages  
+*Updated April 30, 2015  
+  
 Version 1.0.5
 -Moved Gender to Customer account
--Changed Customer Account primary key to include gender and reg_date due to data issues
-
+-Changed Customer Account primary key to include gender and reg_date due to data issues  
+*Updated May 5, 2015  
+  
 Version 1.0.6
-- Added Deployment Date to primary key of messages
+- Added Deployment Date to primary key of messages  
+*Updated May 13, 2015  
