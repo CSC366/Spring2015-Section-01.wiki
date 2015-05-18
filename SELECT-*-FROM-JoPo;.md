@@ -186,3 +186,9 @@
 [DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-setup.sql)
 
 [lab5-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab5-SELECT*FROMJoPo%3B.pdf)
+
+## Lab 6 Deliverables
+
+Here is the pdf document with our Lab 6 Data Warehouse E-R model, relational tables, attributes, and normalization notes.
+
+[lab6-SELECT*FROMJoPo;]()
