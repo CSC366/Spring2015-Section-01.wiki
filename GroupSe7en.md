@@ -160,4 +160,4 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 
 # Lab 6
 Here is a pdf document with our Lab 6 Data Warehouse ER model, Relational Tables, attributes, and normalization notes.
-* [lab6-teamSe7en.pdf](https://www.lucidchart.com/publicSegments/view/55593a0e-2f1c-4f1a-a33d-7cce0a004433)
+* [lab6-GroupSe7en.pdf](https://www.lucidchart.com/publicSegments/view/55593a0e-2f1c-4f1a-a33d-7cce0a004433)
