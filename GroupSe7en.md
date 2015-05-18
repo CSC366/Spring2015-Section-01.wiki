@@ -157,3 +157,7 @@ There are the following differences between the Lab 2 and Lab 3 submissions:
 * [GroupSe7en Q&A] (https://github.com/CSC366/Spring2015-Section-01/wiki/GroupSe7en-Q&A)
 * [QA Notes] (http://pastebin.com/wYjq4pJX)
 * [Database Description (Lab 3)] (https://github.com/CSC366/Spring2015-Section-01/wiki/Database-Description)
+
+# Lab 6
+Here is a pdf document with our Lab 6 Data Warehouse ER model, Relational Tables, attributes, and normalization notes.
+* [lab6-teamSe7en.pdf](https://www.lucidchart.com/publicSegments/view/55593a0e-2f1c-4f1a-a33d-7cce0a004433)
