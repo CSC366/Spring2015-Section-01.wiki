@@ -189,6 +189,4 @@
 
 ## Lab 6 Deliverables
 
-Here is the pdf document with our Lab 6 Data Warehouse E-R model, relational tables, attributes, and normalization notes.
-
 [lab6-SELECT*FROMJoPo;]()
