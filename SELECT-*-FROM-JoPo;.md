@@ -189,4 +189,4 @@
 
 ## Lab 6 Deliverables
 
-[lab6-SELECT*FROMJoPo;]()
+[Lab6 - Data Warehouse Design](https://docs.google.com/document/d/1Uyw6-r2ARTI2pdvFt25CpkrhVJNeR-G_Cd1NzdDUbW8/pub)
