@@ -187,6 +187,6 @@
 
 [lab5-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab5-SELECT*FROMJoPo%3B.pdf)
 
-## Lab 6 Deliverables
+## Lab 6 Deliverable
 
-[lab5-SELECT*FROMJoPo;]()
+[lab5-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab6-SELECT*FROMJoPo%3B.pdf)
