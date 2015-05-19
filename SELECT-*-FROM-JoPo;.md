@@ -189,4 +189,5 @@
 
 ## Lab 6 Deliverable
 
-[lab5-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab6-SELECT*FROMJoPo%3B.pdf)
+[lab56-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab6-SELECT*FROMJoPo%3B.pdf)
+[DB-Datawarehouse-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-Datawarehouse-setup.sql)
