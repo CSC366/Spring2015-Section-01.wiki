@@ -21,4 +21,7 @@
 
 ## [Lab 5 PDF](https://drive.google.com/file/d/0B53wUCs0Kx9nLWxxdEI4YU5aU1k/view?usp=sharing)
 
+## [Lab 6 PDF](https://drive.google.com/file/d/0B9OBbLZjkDymVHNIOUhhdGlMbW8/view?usp=sharing)
+
 ![](http://imgs.xkcd.com/comics/exploits_of_a_mom.png)
+
