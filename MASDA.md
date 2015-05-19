@@ -17,4 +17,6 @@
 ## Lab 5 Documents
 [lab5-MASDA](https://www.dropbox.com/s/jkw0kd0clglqb3k/lab5-MASDA.pdf?dl=0)
 
-[DB-setup.sql](https://www.dropbox.com/s/rcznv4tydzh0id0/DB-setup.sql?dl=0)
+[DB-setup.sql](https://www.dropbox.com/s/rcznv4tydzh0id0/DB-setup.sql?dl=0)  
+
+[Lab 6](https://www.dropbox.com/s/x7npl78g8qh5wmh/Lab6%20HandIn.pdf?dl=0)
