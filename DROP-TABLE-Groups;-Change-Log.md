@@ -20,5 +20,5 @@
 * Culled from Customers attribute Number of Registrations and placed into the Device Registrations Entity. (4/28/15)
 * Added Has_Data relationship between Customers and Customers_Data (4/28/15)
 * Expanded Email_Sent unique constraint to include Deployment ID and Date (4/29/15)
-* Made an entry set called Email_Line with a weak relationship with Messages (5/06/15)
+
 
