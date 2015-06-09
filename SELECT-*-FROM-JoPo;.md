@@ -194,9 +194,9 @@
 [DB-Datawarehouse-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-Datawarehouse-setup.sql)
 
 ## Final Project Deliverable
-1. ### Final Design Report
-1. ### SQL Files
-1. ### CREATE TABLE statements for the operational data store
-1. ### CREATE TABLE statements for the data warehouse
-1. ### SQL Statements customer reports 
-1. ### CSV files 
+### Final Design Report
+### SQL Files
+1. CREATE TABLE statements for the operational data store
+1. CREATE TABLE statements for the data warehouse
+1. SQL Statements customer reports 
+### CSV files 
