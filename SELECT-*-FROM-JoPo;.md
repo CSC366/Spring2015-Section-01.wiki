@@ -198,5 +198,6 @@
 ### SQL Files
 1. CREATE TABLE statements for the operational data store
 1. CREATE TABLE statements for the data warehouse
-1. SQL Statements customer reports 
+1. SQL Statements customer reports
+ 
 ### CSV files 
