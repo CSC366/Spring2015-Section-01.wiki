@@ -201,3 +201,6 @@
 1. [SQL Statements customer reports](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-reports.sql)
  
 ### CSV files 
+1. [AccountRegistrationReport.csv](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/AccountRegistrationReport.csv)
+1. [DeviceRegistrationReport.csv](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DeviceRegistrationReport.csv)
+1. [EmailCampaignPerformance.csv](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/EmailCampaignPerformance.csv)
