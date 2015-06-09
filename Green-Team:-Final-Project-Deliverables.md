@@ -1,8 +1,8 @@
 * Final Design Report
 * [CREATE TABLE statements for operational data store](https://github.com/timendez/MarketingDatabase/blob/master/DB-setup.sql)
-* CREATE TABLE statements for data warehouse
-* SQL statements for data warehouse population
-* [SQL statements for report generation](https://github.com/timendez/MarketingDatabase/blob/master/ReportGeneration.sql)
+* [CREATE TABLE statements for data warehouse](https://github.com/timendez/MarketingDatabase/blob/master/WH-setup.sql)
+* [SQL statements for data warehouse population](https://github.com/timendez/MarketingDatabase/blob/master/WH-build.sql)
+* [SQL statements for report generation](https://github.com/timendez/MarketingDatabase/blob/master/WH-reports.sql)
 
 ## [Reports](https://github.com/timendez/MarketingDatabase/tree/master/Reports)
 
