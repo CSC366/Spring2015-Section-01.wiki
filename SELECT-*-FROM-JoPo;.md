@@ -17,7 +17,6 @@
 | ------------- |:-------------:| -----:|
 | **email_id** | int | Unique Identifier of the customer email address |
 | email_domain | String | Domain of customer email |
-| audience | String | Customer segment
 
 ### CustomerAccount Entity Set:
 | Name        | Type           | Description  |
