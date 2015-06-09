@@ -6,9 +6,6 @@
   * warehouse-setup.sql
   * warehouse-build.sql
 * Report Generation
-
-Reports (CSV)
-
-* Account Registration
-* Device Registration
-* Email Campaign Performance
+  * Account Registration
+  * Device Registration
+  * Email Campaign Performance
