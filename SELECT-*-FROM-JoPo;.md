@@ -192,3 +192,12 @@
 [lab6-SELECT*FROMJoPo;](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/lab6-SELECT*FROMJoPo%3B.pdf)
 
 [DB-Datawarehouse-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-Datawarehouse-setup.sql)
+
+## Final Project Deliverable
+
+### Final Design Report
+### SQL Files
+### CREATE TABLE statements for the operational data store
+### CREATE TABLE statements for the data warehouse
+### SQL Statements customer reports 
+### CSV files 
