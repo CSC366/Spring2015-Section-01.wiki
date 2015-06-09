@@ -20,3 +20,6 @@
 [DB-setup.sql](https://www.dropbox.com/s/rcznv4tydzh0id0/DB-setup.sql?dl=0)  
 
 [Lab 6](https://www.dropbox.com/s/x7npl78g8qh5wmh/Lab6%20HandIn.pdf?dl=0)
+
+[Final Project Deliverables](https://github.com/CSC366/Spring2015-Section-01/wiki/Final-Project-Deliverables)
+
