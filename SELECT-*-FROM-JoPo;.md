@@ -196,8 +196,8 @@
 ## Final Project Deliverable
 ### Final Design Report
 ### SQL Files
-1. CREATE TABLE statements for the operational data store
-1. CREATE TABLE statements for the data warehouse
-1. SQL Statements customer reports
+1. [CREATE TABLE statements for the operational data store](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-setup.sql)
+1. [CREATE TABLE statements for the data warehouse](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-Datawarehouse-setup.sql)
+1. [SQL Statements customer reports](https://github.com/CSC366/Spring2015-Section-01/blob/master/SELECT*FROMJoPo%3B/DB-reports.sql)
  
 ### CSV files 
