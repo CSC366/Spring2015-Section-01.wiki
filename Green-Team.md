@@ -3,6 +3,7 @@
 Aaron Pramana, Eric Tran, Josephine Suen, Scott Lam, Tim Mendez
 
 ## Documents
+* [Final Project](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/FinalDesignReport-GreenTeam.pdf)
 * [lab6-GreenTeam.pdf](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/lab6-GreenTeam.pdf) - [Data Warehouse](https://github.com/timendez/MarketingDatabase/)
 * [lab5-GreenTeam.pdf](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/lab5-GreenTeam.pdf)
 * [DB-setup.sql](https://github.com/CSC366/Spring2015-Section-01/blob/master/GreenTeam/DB-setup.sql)
